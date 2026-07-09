@@ -1,0 +1,1820 @@
+[
+  {
+    "productName": "Terraform Agentic Workflow",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "In an era where developers, and increasingly AI agents, can dynamically provision resources across environments, infrastructure operations are becoming faster and more autonomous than ever before. Terrafirn Agentic Workflow enables organizations to support this shift safely and at scale by introducing consistency, control, and visibility across every stage of the infrastructure lifecycle. Agentic workflows build on this foundation by enabling more autonomous execution across infrastructure operations. Tasks traditionally performed by platform engineers and SRE teams—such as provisioning infrastructure, remediating drift, applying patches, or responding to incidents—can increasingly be initiated and executed by AI agents operating within governed workflows. Rather than replacing human oversight, these workflows support teams by automating repetitive, time-intensive tasks while ensuring every action is policy-driven, auditable, and aligned to organizational standards. If organizations want autonomous infrastructure operations, they first need policy-bounded automation controls that continuously enforce security and compliance, and a unified context layer that enables informed decision making. Standardized infrastructure lifecycle management is the foundation.",
+    "sourceSheet": "Terraform Agentic Workflow",
+    "sourceTimingText": "Tech Exchange/HashiConf (TBD on availability across various features that create this workflow)",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Atlas",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "Atlas Transforms z/OS into a unified, AI driven experience. It discovers everything about a user environment, builds in depth knowledge and understanding and continually updates and learns system artifacts and behaviors to develop real, in depth system intelligence. Atlas can then build and deliver end-to-end testing and implementation roadmaps based on reactive answers to user requirements, or proactively suggest optimization and simplification strategies. Atlas can then use its system intelligence to extract configuration-as-code, and reproduce system copies for development and testing in independent environments with no impact on production workloads. By building its intelligent, live system mapping, working with users to build roadmaps to change, and accurately forecasting, testing and proving change impacts, Atlas empowers users to make business critical decisions and changes to their mainframe environment with a fraction of the human resource, time and risk management currently required.",
+    "sourceSheet": "Project Atlas",
+    "sourceTimingText": "Announce at TechXchange.",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Pipeline Automation for Z",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-16",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "2026-06-26",
+    "description": "IBM Pipeline Automation for Z streamlines the software development lifecycle with AI-driven workflows that accelerate how mainframe applications are built, validated, and delivered. By embedding automation and analytics across every stage and unifying DevOps capabilities into a pipeline-driven model, it enables faster, high-quality, and reliable delivery at scale.",
+    "sourceSheet": "Developer Pipeline Automation Z",
+    "sourceTimingText": "Annoucement date is June 16th, and GA date is June 26th, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Sovereign Postgres",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "IBM Sovereign Postgres is an enterprise-grade distribution of PostgreSQL designed to help enterprises power their sovereign data estates and operationalize data for the agentic AI era. Built on the ubiquitous PostgreSQL open-source foundation and hardened by IBM for sovereign data and AI, the offering delivers the performance, resilience, security, and operational consistency required by modern AI-first applications. Enterprises are navigating two converging shifts: AI-first transformation requiring trusted, governed, and high-performance data pipelines; and data sovereignty mandates requiring strict control over data residency, access, and compliance. While PostgreSQL has become the de facto open database standard, it lacks the enterprise-grade capabilities required for regulated, sovereign, and AI-driven environments at scale. IBM Sovereign Postgres closes this gap. Key capabilities include: end-to-end governance over data residency and access with built-in compliance, auditing, and policy enforcement; IBM-grade encryption, identity integration, and security controls; native support for vector data and AI pipelines enabling RAG, copilots, and agent-driven applications; seamless integration with IBM watsonx for governed AI; high availability with automated failover; Kubernetes-native deployment on OpenShift; and automated lifecycle management including provisioning, patching, upgrades, and monitoring.",
+    "sourceSheet": "Sovereign Postgres",
+    "sourceTimingText": "46287",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Boundary 1.0 GA features include RDP session recording, Kubernetes Helm chart support, Admin UI enhancements for Grants, and Project scoped aliases",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-30",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "HashiCorp",
+    "date": "2026-06-30",
+    "description": "This is a really major milestone for Boundary to debut the 1.0 release. It reflects on Boundary’s maturity, it’s track record in production usage in many large scale customer environments. And it reflects the enterprise resiliency that has been hardened over the past several years. Despite not have all the bells and whistles, it’s simplicity has been proven to win and displace larger and more complex competitors that have been in the business for years. And although this release is not about features, it does closes some major feature gaps that customers have been waiting for. This includes RDP credential injection for improved compliance and auditing in Windows environments. It support Kuberenetes Helm to support modern customers in Kubernetes environments. It supports scoped aliases for better scale. And lastly, it provides simpler UX to configure permissions.",
+    "sourceSheet": "Boundary 1.0 GA",
+    "sourceTimingText": "June 30th for announcement and availability",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "watsonx Orchestrate / Agentic Control Plane  - Observability, Evaluations, Optimizations",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "Bring any agent into Orchestrate and govern it from a single control plane. Organizations are building agents across a growing ecosystem of AI platforms. Orchestrate makes external agents first-class citizens, enabling teams to register, manage, govern, and deploy agents built on platforms like AWS Bedrock and Azure AI Foundry while connecting them directly to business channels.",
+    "sourceSheet": "wxO Obsv, Eval, Opt NFI",
+    "sourceTimingText": "Q3",
+    "extractionNotes": {
+      "nfiNpiReason": "sheet name contains NFI",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "watsonx Orchestrate / Agentic Control Plane  - manage any agent as a 1st class citizen",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "Bring any agent into Orchestrate and govern it from a single control plane. Organizations are building agents across a growing ecosystem of AI platforms. Orchestrate makes external agents first-class citizens, enabling teams to register, manage, govern, and deploy agents built on platforms like AWS Bedrock and Azure AI Foundry while connecting them directly to business channels.",
+    "sourceSheet": "wxO Manage Any Agent NFI",
+    "sourceTimingText": "Q3",
+    "extractionNotes": {
+      "nfiNpiReason": "sheet name contains NFI",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Controls, Agent Identity and Security",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "Secure agents with the same identity foundation used across the enterprise. Enable agents to operate with governed identities that integrate directly with enterprise identity providers, helping organizations enforce access policies, audit actions, and establish trust across AI workflows.",
+    "sourceSheet": "wxO Controls, Ag Identity & Sec",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM webMethods Hybrid Integration Launchpad",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-07-29",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-07-29",
+    "description": "IBM webMethods Hybrid Integration Launchpad is the unified AI experience layer for IBM webMethods Hybrid Integration, designed to help users move from intent to validated integration outcomes through a single, continuous, agent-powered experience. Launchpad provides a guided entry point where users can express a business or technical goal in natural language, receive contextual guidance, invoke supported integration capabilities, validate results, and understand what happened and why. It is not a standalone chatbot or a replacement for existing product interfaces. Instead, it sits above specialized agents and product capabilities, bringing together user intent, agent collaboration, governed execution, documentation intelligence, and explanation into one cohesive experience. For the launch, Launchpad will orchestrate collaboration between the Integration Agent and Documentation Insights Agent through an agent-to-agent orchestration layer. The Integration Agent performs supported execution, testing, and validation actions, while the Documentation Insights Agent provides contextual, source-backed guidance based on the user’s task, configuration, execution result, or error. By unifying these capabilities, Launchpad reduces the fragmentation and cognitive load that users face today when navigating product surfaces, documentation, agents, and execution results separately. It helps semi-technical users translate intent into guided action while giving expert users faster execution paths, clearer validation, traceability, and documentation-backed troubleshooting. Strategically, Launchpad establishes the foundation for agentic integration building across IBM webMethods Hybrid Integration. It creates a scalable AI experience layer for future cross-agent and cross-domain workflows spanning integration, observability, B2B, MFT, API management, and broader agent-ready enterprise capabilities.",
+    "sourceSheet": "wM Hybrid Integration Launchpad",
+    "sourceTimingText": "GA on July 29th",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Vault Next",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Vault Next is the next-generation architecture for Vault, designed to address the evolving security needs of modern cloud-native, automated, and AI-driven environments. It extends Vault's core capabilities in secrets management, identity, and access security while introducing a more modern architecture, operating model, and developer experience. Vault Next continues to solve the same fundamental customer challenges as Vault today, protecting secrets, securing machine-to-machine communications, and enforcing identity-based access controls, but expands support for emerging use cases such as non-human identities (NHIs), agent-to-agent interactions, and agentic security. It is designed to help organizations secure workloads, services, applications, and AI agents across hybrid and multi-cloud environments. Vault Next provides a foundation for improved scalability, usability, and integration across the broader security ecosystem. It will initially launch with a focused set of capabilities that modernize how organizations manage secrets, identities, and authorization for both human-managed and autonomous systems, Vault Next provides a strategic foundation for securing the next generation of enterprise applications, infrastructure, and AI-enabled workflows.",
+    "sourceSheet": "Vault Next",
+    "sourceTimingText": "Public Preview (HashiConf / TXC), GA (1H 2027)",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Control Plane",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "The Secure Control Plane is an optional governance layer that sits above Vault, Boundary, and Radar. It provides unified visibility, reporting, and governance signals across clusters and environments, while leaving runtime operations, configuration, and enforcement within each individual product. Large organizations often operate multiple Vault environments across clouds, regions, and business units, creating challenges around visibility, governance, reporting, and lifecycle management. The Secure Control Plane addresses these challenges by aggregating metadata and operational signals across deployments to provide a single source of truth for security teams, platform engineers, and compliance stakeholders. By providing consistent governance and visibility across environments while allowing Vault to remain the system of record within each deployment, the Secure Control Plane enables organizations to scale security operations, reduce complexity, and improve confidence in their enterprise security posture.",
+    "sourceSheet": "Control Plane",
+    "sourceTimingText": "Public Preview (HashiConf / TXC), GA (1H 2027)",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Vault Enterprise 2.1",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "2026-10-20",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "2026-10-20",
+    "description": "Vault Enterprise is a secrets and identity security platform that protects sensitive data across hybrid, multi-cloud, and AI-driven environments. With increasing focus on non-human identities (NHIs), including workloads, services, and AI agents, Vault securely authenticates, authorizes, and delivers secrets at scale while eliminating long-lived credentials. Vault Enterprise 2.1 focuses on strategic investments that expand market opportunity, reduce churn, and address enterprise requirements. Key priorities include NHI and Agentic IAM capabilities such as agent registration, identity metadata, policy enforcement, OAuth-based authorization, and secretless authentication. The release strengthens OpenShift and Red Hat integrations through cert-manager, Vault Secrets Operator enhancements, and Kubernetes encryption support. PKI modernization continues with PKCS#12 keystore support and expanded public CA integrations. Additional investments include automated secrets lifecycle management, credential rotation, observability, and Secrets Sync enhancements. Vault 2.1 also advances post-quantum readiness, crypto agility, NIAP/Common Criteria certification, FIPS compliance, IBM Power support, and improved onboarding to accelerate adoption and retention. Vault Secrets Operator (VSO) enhancements in Vault Enterprise 2.1 improve Kubernetes-native secrets management and platform integration. Instant Updates now support additional secret types, enabling faster propagation of secret changes to applications without manual intervention. Vault Kubernetes Key Management (VKKM) extends Vault’s role in Kubernetes by providing centralized encryption key management for Kubernetes data protection workflows. The release also introduces a cert-manager issuer for Vault, simplifying certificate issuance and lifecycle management by allowing cert-manager to directly leverage Vault as a certificate authority. Together, these updates strengthen Kubernetes security, automation, and operational efficiency for platform engineering teams.",
+    "sourceSheet": "Vault Enterprise 2.1 & VSO Upda",
+    "sourceTimingText": "October 2026 (HashiConf / TechXChange timeframe)",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Maximo Application Suite Select",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-11-20",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Maximo / Asset Management",
+    "date": "2026-01-20",
+    "description": "Maximo Application Suite Select helps maintenance and operations teams reduce downtime, improve efficiency, and keep critical equipment running reliably. Built for plants with lean teams and high expectations, it replaces spreadsheets, paperwork, and disconnected maintenance tools. Teams can manage work orders, automate preventive maintenance, track asset history, complete inspections, monitor downtime, and manage parts from a single mobile-friendly application. When production stops, they call you. Maximo Application Suite Select helps teams stay ahead of problems instead of reacting to them. Work orders, maintenance schedules, inspections, equipment history, and asset performance data are connected in one place. Teams gain visibility into recurring issues, maintenance priorities, and resource utilization. More than a basic CMMS, Maximo Application Suite Select helps teams work smarter and standardize maintenance processes. Built-in condition triggers, failure tracking, dashboards, inventory controls, and purchasing workflows improve planning and support better decisions. Built on IBM Maximo, a proven leader in maintenance and asset lifecycle management, Maximo Application Suite Select provides access to the same proven foundation trusted by leading manufacturers, utilities, transportation networks, and critical infrastructure operators worldwide. Organizations can start with the capabilities they need today. As requirements grow, they can expand into advanced reliability, operational optimization, asset investment planning, and enterprise asset lifecycle management capabilities. All on a platform designed to scale with their business. Start simple. Improve performance faster. Grow without starting over.",
+    "sourceSheet": "Maximo Application Suite Select",
+    "sourceTimingText": "Target GA readiness assessment: November 2026. Announcement MVP in Dec at IMC or Jan 2027 (Suggest January announce avoiding holidays)",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Maximo Application Suite 9.2",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-06-25",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Maximo / Asset Management",
+    "date": "2026-06-25",
+    "description": "Maximo Application Suite 9.2 brings asset-first AI directly into the workflows where work happens—across reliability, maintenance, field service, safety, and operations—enabling teams to identify issues earlier, make better decisions faster, and execute with greater consistency. It expands AI across key operational domains and introduces agentic workflows that guide decisions and move work forward in practical, operationally grounded ways.",
+    "sourceSheet": "MAS 9.2",
+    "sourceTimingText": "June 25th GA and Announcement",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "HCP Packer integration into HCP Terraform",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Bringing HCP Packer's image governance capabilities to HCP Terraform. Customers will be able to build, deploy, and manage system images (AMIs, VMs, Docker containers, and more) directly from HCP Terraform and eventually Terraform Enterprise.",
+    "sourceSheet": "HCP Packer integration HCP TF",
+    "sourceTimingText": "Tech Exchange/HashiConf - public beta",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Guardium Exposure Manager",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-07-30",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "Security / Governance",
+    "date": "2026-07-30",
+    "description": "AI adoption is accelerating faster than organizations can secure the enterprise data flowing through it, which can cause data exposure risk. Without visibility into AI data usage and exposure, organizations risk leaking sensitive information, violating compliance requirements, and losing competitive advantage. IBM Guardium Exposure Manager delivers end-to-end visibility and control over enterprise data used across AI applications, databases, and endpoints to allow you to secure AI data. By monitoring how data enters, transforms within, and exits AI systems, organizations can proactively identify sensitive data exposure risks, strengthen AI governance, and securely scale enterprise AI adoption.",
+    "sourceSheet": "Guardium Exposure Manager GA",
+    "sourceTimingText": "GA on July 30, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "HCP Terraform Developer Portal (Public Preview)",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Terraform Developer Portal extends HCP Terraform with a self-service experience that enables developers to provision and manage infrastructure using organization-approved Terraform workflows. Platform teams can publish curated infrastructure templates and workflows that allow developers to safely consume infrastructure without requiring deep Terraform expertise. Many organizations have standardized on Terraform but struggle to scale usage beyond a small group of infrastructure specialists. Terraform Developer Portal helps platform teams expose approved infrastructure through a governed self-service experience, increasing Terraform adoption while maintaining governance, security, and operational consistency. Public Preview is targeted for HashiConf / TechXchange 2026.",
+    "sourceSheet": "TF Developer Portal Public Prev",
+    "sourceTimingText": "IBM TechXchange/HashiConf 2026 and Tier 2",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Terraform MCP server 1.0 GA",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Terraform MCP server enables AI assistants like IBM Bob, Claude, and GitHub Copilot to interact with your Terraform infrastructure through the Model Context Protocol (MCP). By connecting AI to your infrastructure workflows, teams reduce manual effort, eliminate context switching between tools, and accelerate delivery without compromising security.",
+    "sourceSheet": "Terraform MCP server GA",
+    "sourceTimingText": "46181",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "webMethods Integration Flow Pilot",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-07-17",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-07-17",
+    "description": "webMethods Integration Flow Pilot or simply Flow Pilot is an AI-assisted development capability in IBM webMethods Hybrid Integration that helps integration developers build, modify, and maintain integrations more efficiently using natural language inside their coding environment. At its core, Flow Pilot introduces a new, human-readable format called Flow Script, which replaces traditional XML-based integration artifacts as the developer’s source of truth. This format is designed to be easy to read, edit, and manage in Git, enabling modern software practices like version control, code reviews, and CI/CD pipelines. Developers use Flow Pilot directly within their IDE (such as VS Code or Designer) alongside an AI coding assistant like GitHub Copilot or IBM Bob. Instead of manually constructing integration logic step-by-step, developers can describe the desired functionality in plain English, requesting a flow that calls an API, maps data, and handles errors. The AI then generates structured Flow Script that conforms to a predefined grammar and enterprise rules. A key feature of Flow Pilot is its grammar-constrained generation, which ensures that AI output is syntactically valid and aligned with webMethods Flow semantics. Additionally, teams can define organizational standards—such as naming conventions, logging practices, and error handling in a repository-level instruction file, which the AI automatically follows. Flow Pilot also accelerates development by generating documentation and unit tests alongside integration logic, improving maintainability and quality. Importantly, Flow Pilot operates at developer time, not runtime. It complements existing integration agents within IWHI by bringing AI capabilities directly into the developer’s workflow, enabling faster, more consistent, and more governed integration development.",
+    "sourceSheet": "wM Integration Flow Pilot",
+    "sourceTimingText": "GA on July 17th",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Cognos Analytics as a Service",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-09-01",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "Data & AI",
+    "date": "2026-10-01",
+    "description": "IBM Cognos Analytics SaaS on MCSP delivers trusted, enterprise‑grade analytics as a fully managed native SaaS solution hosted on leading hyperscaler platforms such as AWS. It combines Cognos's proven analytics and AI‑driven insights with the scalability, resilience, and global reach of hyperscaler cloud infrastructure. Built on IBM’s MCSP architecture, the offering provides standardized operations, built‑in security, compliance, and SLA‑backed reliability and managing the complete service lifecycle - provisioning, upgrades, patching, monitoring, and support - significantly reducing operational complexity and IT overhead for the clients. Running on AWS enables shorter maintainence window, elastic scaling, high availability, disaster recovery, and alignment with existing cloud strategies, while supporting data residency and regulatory requirements. Organizations gain faster time to insight through AI‑assisted analytics and governed self‑service, without compromising security or control.",
+    "sourceSheet": "Cognos Analytics SaaS MCSP",
+    "sourceTimingText": "Announcement Date: September 1st\nGA: October 1st 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "webMethods B2B : B2B Workspace & Document Traceability ​",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "B2B Workspace is a user-friendly portal that extends webMethods B2B beyond integration teams by enabling integration specialists to quickly create and publish lightweight, role-based apps on top of live B2B document data. Instead of responding to repeated ad hoc requests for exports, reconciliation views, or custom reports, specialists can package the most common business needs into self-serve dashboards, queries, and views that business users can access directly. The initial focus is on visibility—making it easy for non-technical users to find the information they need, when they need it, in a format that makes sense for day-to-day operations. Over time, the Workspace is designed to be extensible, supporting additional app types that go beyond visibility into operational tools such as analytics dashboards, anomaly detection experiences, and streamlined document submission flows. Document Traceability is the first flagship capability delivered through B2B Workspace. It provides real-time, end-to-end visibility into business document flows across partners, systems, and processes, turning fragmented events into a coherent document narrative. Instead of forcing teams to piece together what happened from logs and timestamps, Document Traceability shows the full document story: current status, upstream and downstream dependencies, and exceptions that indicate delays, missing acknowledgments, or failed transactions. This enables operations and line-of-business teams to answer “Where is my document?” quickly, understand what is impacted, and act faster—while reducing reliance on IT for routine visibility and accelerating issue resolution across the B2B ecosystem.",
+    "sourceSheet": "wm B2B - B2B workspace +DocTrac",
+    "sourceTimingText": "46174",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "ONE Integration (fka Medley)",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-10-20",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-12-20",
+    "description": "ONE Integration is IBM’s strategic effort to simplify and strengthen its enterprise integration story by bringing key integration capabilities under a clearer, more unified platform identity. It addresses a real customer problem: organizations are trying to modernize across cloud, SaaS, on-premises, partner ecosystems, APIs, files, data, events, and legacy systems, but their integration estates are often fragmented across tools, teams, product identities, and deployment models. This fragmentation slows modernization, increases governance and operational risk, and makes it harder to realize value from AI, automation, and hybrid cloud investments. This NPI is especially important for current customers because it begins reducing friction in how they understand, buy, deploy, and expand IBM integration capabilities. At the same time, it should be framed as one step in a multi-year, multi-phase journey rather than the full portfolio transformation. The larger integration portfolio rebrand may not announce until after technical foundational and user experience convergence work is complete, so expectations should be managed carefully around what changes now versus what comes later. ONE Integration aligns most directly to IBM’s 2026 Innovation Theme 3, Hybrid Operations in the AI Era, and supports IBM Software’s broader “Connect your hybrid world” narrative and Integration and Resilience pillar. It is best understood as a portfolio and GTM evolution, not a net-new category. The ideal customers are medium-to-large enterprises, with strongest fit in large, regulated, integration-heavy organizations that need to modernize without disruption. ONE Integration competes with MuleSoft, Boomi, Workato, and Azure Integration Services by emphasizing hybrid enterprise depth, governance, resilience, and breadth across APIs, applications, B2B/MFT, legacy systems, and self-managed deployment.",
+    "sourceSheet": "One Integration",
+    "sourceTimingText": "The target announcement date for CP4I+IWHI is Oct 2026, with the announcement expected to support sales pivot and rebrand of CP4I/IWHI parts, while full GA / Release 1 availability is targeted for Dec 2026.",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Finn for IBM Z (WXA4Z V4)",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "Finn for IBM Z is the evolution of watsonx Assistant for Z and is envisioned as an agentic AI operations platform that acts as an expert IBM Z operator, helping customers deploy, manage, troubleshoot, secure, and optimize IBM Z environments through natural language interactions. Rather than being a simple chatbot or assistant, Finn is positioned as an autonomous operator that can analyze situations, build plans, execute actions, and continuously improve operations while keeping humans in control. It is an agentic experience that is aligned across IBM Infrastructure (Cloud, Power, Storage, etc.) and supports industry standard deep-agent capabilities leveraging agentic skills (see https://agentskills.io). It supports fit for purpose inferencing based on a mix of LLMs. Tier 1 agents can leverage smaller LLMs like Granite, and are optimized to support privacy-sensitive deployments on IBM Z with Spyre cards. These models and agents work well for: Q&A, Navigation, Knowledge retrieval, and basic automation The strategic ask from customers is moving toward: \"Investigate this incident across my environment, determine root cause, correlate data from multiple systems, recommend a fix, and optionally execute it.\" That requires deep agents capable of long-running reasoning, planning, memory, iterative analysis and autonomous workflows based on a mix of LLMs including mid-sized models such as gpt-oss-120b or frontier models. Finn will provide the agentic architecture, memory, planning, safety controls, and deep-agent capabilities needed to deliver that future while preserving the investments already made in WXA4Z agents, skills, MCP tools, ZRAG, and integrations.",
+    "sourceSheet": "Finn for IBM Z (aka WXA4ZvNext)",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Polaris",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "Project Polaris is IBM's AI-native integration intelligence layer that unifies context, governance, management, and automation across the enterprise integration estate. Built on a rich metadata and context layer powered by MCP-enabled connectivity, Polaris aggregates operational data, business logic, transaction flows, and integration knowledge from IBM MQ, webMethods, B2B, Managed File Transfer (MFT), API management, event streaming, and other integration technologies into a single intelligent system. Today's integration environments are fragmented across products, consoles, runtimes, and operational teams. Critical business context is distributed across messaging systems, event streams, APIs, file transfers, and application workflows, making it difficult to understand, govern, troubleshoot, and evolve end-to-end business processes. As organizations adopt AI and agentic operating models, these environments were never designed for natural language interactions, autonomous agents, or AI-assisted operations. Polaris addresses this challenge by creating a unified intelligence layer across the integration runtime. Through MCP-enabled interfaces, Polaris makes integration capabilities, metadata, and operational context accessible to both humans and AI agents. Users can interact with their integration estate using natural language to understand business transactions, analyze operational health, create new integration flows, automate tasks, and govern activity across the environment. Polaris federates with and leverages Confluent's Intelligence Layer for Kafka and streaming environments while extending intelligence across the broader integration landscape, including MQ, webMethods, B2B, MFT, APIs, and other integration assets. Rather than replacing existing tools, Polaris provides a unified context, management, and governance layer that works across them. What differentiates Polaris is IBM's breadth of integration capabilities and the ability to create a single intelligent view across multiple integration modalities. The result is faster delivery, simplified operations, stronger governance, improved visibility, and the ability to safely scale AI-driven integration and automation across the enterprise. Polaris is not a CI/CD platform, developer toolchain, or standalone agent runtime. It is the intelligence layer that makes enterprise integration systems understandable, governable, and consumable in the agentic era. One Sentence: Project Polaris is the AI-native integration intelligence layer that unifies context across MQ, webMethods, B2B, MFT, APIs, and integration runtimes, enabling humans and AI agents to build, manage, govern, and operate enterprise integrations through a single intelligent interface.",
+    "sourceSheet": "Project Polaris",
+    "sourceTimingText": "46296",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "zSecure Detection 3.2.0",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-20",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "2026-06-20",
+    "description": "IBM zSecure Detection helps organizations proactively identify and respond to security threats across data access and network activity on z/OS. By analyzing dataset usage and network connections, it improves visibility into mainframe behavior such as forms of privilege escalation. Or monitor accelerated crypto operations, its reduces time to detection, and mitigates risk from untrusted or anomalous activity. With rules-based security intelligence and real-time, reversible response, zSecure Detection enables targeted remediation actions such as account quarantine and dynamic network micro-segmentation, while supporting evolving regulatory and compliance requirements. By unifying host-based threat detection, network security monitoring, AI/ML-driven analytics, and compliance management.",
+    "sourceSheet": "zSecure Detection 3.2.0",
+    "sourceTimingText": "GA: 19 Jun 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Governance graph",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "The watsonx.governance governance graph gives enterprises a near real time, connected view of every AI asset across models, agents, tools, use cases, risks, controls, and compliance obligations. Unlike traditional AI catalogs, it captures relationships between AI systems and enterprise GRC context to create a single source of truth for visibility, accountability, and control. Organizations can identify shadow AI, assess exposure across environments, and continuously monitor risk and compliance at scale. By reducing manual oversight and connecting governance directly to business outcomes, the governance graph helps enterprises accelerate trusted AI deployment and scale AI innovation with confidence.",
+    "sourceSheet": "Governance Graph",
+    "sourceTimingText": "GA: Q3 TBD",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "watsonx.governance integration with watsonx Orchestrate",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "This feature enables automated governance and compliance integration between agent platforms like watsonx Orchestrate (wxO) and enterprise governance systems. It ingests evaluation and runtime metrics from AI agents, maps them to organizational risks, policies, and controls, and provides a centralized view for compliance oversight. The solution streamlines evidence collection by automatically pulling evaluation data, guardrail enforcement metrics, and operational controls into governance workflows.",
+    "sourceSheet": "wxgov & wxO integration",
+    "sourceTimingText": "GA: Q3 TBD",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Shadow AI Detection",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-22",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Security / Governance",
+    "date": "2026-06-22",
+    "description": "Shadow AI Detection helps organizations identify, govern, and monitor AI assets operating across their enterprise environments. The feature automatically scans connected platforms and collects metadata such as asset names, descriptions, versions, statuses, models, tools, and dependencies. AI-powered semantic matching compares discovered assets against existing governance records, helping teams quickly identify unmanaged assets, reduce manual effort, and avoid duplicate records. Users can onboard newly discovered assets into governance workflows or link them to existing records for ongoing oversight. Continuous scanning detects changes and automatically synchronizes updates, creating an auditable record of asset evolution. This provides organizations with greater visibility, governance, and risk management for AI initiatives at scale.",
+    "sourceSheet": "Shadow AI Detection",
+    "sourceTimingText": "GA June 22, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Regulatory Horizon Scanning in watsonx.governance",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "2026-06-22",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-06-22",
+    "description": "Regulatory Horizon Scanning for watsonx.governance is a new capability that enables enterprises to continuously monitor, interpret, and operationalize global AI regulatory developments directly within their AI governance workflows. As AI regulations accelerate across jurisdictions — from the EU AI Act to emerging national data protection and model risk standards — organizations face mounting pressure to stay compliant while scaling AI responsibly. Powered by an integration with CUBE’s global regulatory intelligence platform, Regulatory Horizon Scanning automatically ingests regulatory updates from authoritative sources including regulators, standards bodies, legislative authorities, and industry associations. These updates can be mapped directly to AI systems, models and governance artifacts within watsonx.governance, creating a traceable and auditable chain of regulatory impact. Unlike manual regulatory tracking or disconnected monitoring tools, this capability embeds real-time regulatory awareness into operational governance processes. Organizations can trigger reviews, initiate gap assessments, update controls, and document actions — all within existing governance workflows. The result is reduced manual effort, improved cross-team visibility, faster response to regulatory change, and stronger audit defensibility. By connecting regulatory intelligence with AI lifecycle governance, IBM enables enterprises to move from reactive compliance to proactive regulatory readiness. Regulatory Horizon Scanning helps risk, compliance, and AI leaders confidently scale AI initiatives while maintaining alignment with evolving legal, ethical, and industry standards worldwide.",
+    "sourceSheet": "Regulatory Horizon Scanning",
+    "sourceTimingText": "Q2 - June 22",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Db2 Serverless",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-20",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Data & AI",
+    "date": "2026-06-20",
+    "description": "IBM Db2 Serverless gives users a fast, self-service way to create a Db2 database, connect it to an application, and rely on the service to scale as demand changes. The release brings the trusted foundation of Db2 into a serverless model, including pay-as-you-go pricing, elastic scaling, scale-to-zero during periods of inactivity, automated infrastructure maintenance, and snapshot-based branching for development and testing workflows. The launch comes as application development is shifting toward AI-assisted tools and agents that can help developers assemble applications, provision services, and connect infrastructure. In this new model, databases must be easier for both people and agents to discover, create, manage, and connect to without manual setup or upfront capacity planning. IBM Db2 Serverless establishes the foundation for this agent-first experience by combining serverless provisioning, service management APIs, MCP Gateway support for service lifecycle operations, and a simplified management experience.",
+    "sourceSheet": "IBM Db2 Serverless",
+    "sourceTimingText": "30th June 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Engineering AI Hub v1.3",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-16",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-06-18",
+    "description": "IBM Engineering AI Hub 1.3 advances IBM Engineering Lifecycle Management from a set of specialist agents into a unified, extensible agentic automation platform for engineering teams. The release introduces a managed Model Context Protocol endpoint that gives agents and MCP-ready clients governed, lifecycle-aware access to ELM data, including requirements, work items, tests, configurations, and traceability. Rather than requiring customers to build and maintain custom MCP servers on top of public APIs, AI Hub 1.3 provides enterprise-ready access grounded in native engineering semantics, ELM permissions, auditing, monitoring, rate limiting, and human-in-the-loop validation. The release also makes IBM specialist agents A2A-compliant so they can participate in orchestrated, multi-agent workflows. AI Hub 1.3 supports customer-approved LLM inferencing options, and supports Kubernetes installs without a hard dependency on Red Hat OpenShift. It also introduces a technical preview of vectorized LQE data to enable semantic search and retrieval-augmented generation at scale. Together, these capabilities help engineering organizations make ELM AI-ready, reduce custom AI integration burden, and scale governed AI-assisted automation across the engineering lifecycle.",
+    "sourceSheet": "IBM Engineering AI Hub v1.3",
+    "sourceTimingText": "Worldwide announcement: June 16, 2026. Planned availability: needs confirmation because the PRFAQ states June 19, 2026, while the screenshot shows General Availability on June 18, 2026.",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Business Value alignment",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "The watsonx.governance Business Value & Accountability Framework helps organizations maximize the return on their AI investments by connecting AI initiatives directly to measurable business outcomes. The feature embeds business case development into AI onboarding, enabling teams to define expected benefits, costs, payback periods, and ROI before deployment. AI use cases can be aligned to strategic business objectives through configurable workflows and standardized taxonomies, creating traceability between AI investments and enterprise priorities. Ongoing monitoring provides visibility into objective-level and use-case-level performance through KPI tracking, workflow-driven updates, and AI consumption metrics. This enables organizations to measure business impact, strengthen accountability, prioritize investments, and continuously optimize their AI portfolio.",
+    "sourceSheet": "Business Value Alignment (gov)",
+    "sourceTimingText": "46199",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM COBOL Elevate for z/OS",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-07-07",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "2026-08-28",
+    "description": "IBM COBOL Elevate for z/OS is a unique, comprehensive solution for modernizing business-critical COBOL applications, delivering value on its own and enhanced by Bob. COBOL Elevate delivers three integrated capabilities: Accelerate Performance: Automatically boosts COBOL performance on IBM Z with simple, one-time setup. Delivers near-latest compiler performance levels without repeated tuning. Eliminates 100% of performance analysis effort and reduces testing effort by up to 80%. Simplify Compiler Upgrades: Accelerates upgrade to Enterprise COBOL 6 with automated analysis and reporting. Reduces risks and upgrade cost by up to 50% through AI-assisted analysis and actionable recommendations. Keeps mission-critical applications on supported compiler levels. Provide Performance Insights: Provides performance insights across COBOL applications. Identifies performance issues directly at source-code level. Delivers prioritized recommendations. Enables proactive resolution of performance issues before production. The solution eliminates resource and skill barriers through a set-it-once model that automates COBOL application performance optimization with no ongoing intervention. It accelerates COBOL upgrades using automated AI assistance and enables developers of all skill levels to resolve performance issues with quick identification and actionable recommendations. Organizations maximize platform investment by fully utilizing latest IBM Z hardware and COBOL language features, improve code quality by resolving long-standing invalid data issues and program defects, and prevent performance problems before they impact production.",
+    "sourceSheet": "IBM  COBOL Elevate for zOS",
+    "sourceTimingText": "Announcement Date: July 7, 2026\nGA Date: August 28, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Vault SaaS Platform for Government",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "IBM Vault SaaS Platform for Government including FedRAMP High and IL2 certification is designed to bring enterprise-grade secrets management and data protection capabilities to U.S. public sector environments with stringent compliance requirements. This release targets FedRAMP High authorization and is aligned to achieve Impact Level 2 (IL2), enabling use across a broad set of civilian federal agencies and select Department of Defense (DoD) use cases that handle Controlled Unclassified Information (CUI).",
+    "sourceSheet": "Vault SaaS Pltfm for Government",
+    "sourceTimingText": "TBD but could be a possible HashiConf / TechXchange announcement but GA is not scheduled until Nov/Dec. HashiConf / TechXchange needs to be further evaulated. AWS Re:Invent could also represent a launch event.",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Agentic AI in IWHI",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "AI is transforming how organizations deliver integrations and APIs, not just accelerating them, but turning them into the foundation of AI Agents and the agentic enterprise. The relationship is symbiotic: integrations and APIs provide the data, context, and connectivity that power AI Agents, while agents in turn accelerate, optimize, and safeguard the integration lifecycle. Together, they form a continuous loop where integration powers intelligence, and intelligence makes integration smarter and faster. We are reimagining enterprise integration with AI agents at the heart of our iPaaS. What once took hours - whether designing, testing, deploying or resolving issues - now happens in minutes. Our agents accelerate every stage of the lifecycle, from reusing existing assets to building new flows and resolving complex errors, collapsing effort and complexity into clear, actionable steps. And this across all integration patterns: Apps, APIs, events, files, and B2B. This is not about incremental gains. It's a fundamental shift in productivity. By combining agentic automation with centralized discovery, observability, security and governance from our Global Catalog, we give organizations both velocity and control. Experts move faster than ever, while less experienced users can safely self-serve within guardrails. With the Model Context Protocol embedded in our API Studio, users can rapidly expose and publish APIs in forms immediately consumable by AI Agents. This allows powerful agents - built with technologies such as watsonx Orchestrate, for HR, finance, procurement, or other similar business functions, to directly access the necessary backend data and drive actions through the APIs managed on IWHI. The results are dramatic: time to value shrinks, the number of incidents drops, and the business impact of incidents is significantly reduced. Agents don't just automate - they guide, reuse, optimize, and protect, ensuring integration work directly drives business outcomes. We're transforming integration from a specialized discipline into a universally accessible capability. With AI-driven speed and assurance, enterprises can connect, innovate, and adapt in real-time. This is integration at the speed of AI - where complexity dissolves, expertise scales, and agility becomes the default.",
+    "sourceSheet": "Agentic AI in IWHI",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "API Connect 2025 Innovation",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "API Connect is an agentic AI-powered API Management solution that helps teams simplify integration with internal and external consumers, both applications and agents. It empowers developers to build and manage APIs more efficiently, while securely exposing business functionality for consumption, maximizing control, speed, and ROI across hybrid and multi-cloud environments. Our product is recognized as a market leader by both Gartner and Forrester, and we have the most comprehensive and complete set of capabilities available today. In the past year, the market has fundamentally changed, and we've focused our innovation to ensure that we're out in front of these trends and maintain our leadership. AI is rapidly maturing and changing the way we work. We've delivered an AI Gateway, giving our customers visibility into and control over their usage of AI, and we're continuing to enhance that as new models gain traction and the way people interact with those models changes. Agentic AI has become a powerful productivity tool and at the same time introduced a new channel for businesses to interact with their customers. Our API Agent lets developers skip the learning curve and perform API Creation and Management tasks easily via chat. We're enhancing API Agent with more tools, expanding its capabilities further into the API lifecycle, and bringing it closer to where developers work. Our new API Studio brings API Agent to the desktop, with a unified agentic experience for developing, testing, securing, and publishing APIs. Customer environments are becoming more complex. Legacy environments and APIs remain critical, but new workloads are being deployed in cloud-native architectures and on hyperscaler environments. These new workloads require a lighter, faster, easier-to-manage gateway that can autoscale with the workload. To that end, we’re introducing the new DataPower Nano Gateway, the lightest and fastest API Gateway on the market, serving as the backbone of our future gateway strategy, including agentic protocols. This complexity also comes with heterogeneity; many customers have chosen to deploy different API Management solutions in different environments. To help clients manage this complexity, we’ve introduced Federated API Management, with SDKs that allow you to capture inventory and telemetry and implement subscription management for any third-party gateway. We’re also shipping supported, out of the box versions of these capabilities for the two most popular gateways on the market today: the AWS API Gateway and Azure API Management. We’re going to keep building this out, adding Governance capabilities, and building out supported implementations for other popular APIM solutions.",
+    "sourceSheet": "API Connect Innovation",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "App Connect Enterprise Agent  - in Public Preview",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "We are introducing AI-powered agents that automate and optimize key integration tasks across ACE environments. These agents assist with topology discovery, resource optimization, flow inspection, deployment planning, and runtime governance. By doing so, they reduce operational overhead, accelerate change delivery, and improve visibility and control across the integration estate. The solution includes specialized agents: - Supervisor Agent for centralized orchestration, - Topology Analyzer for real-time runtime and licensing insights, - Resource Manager Inspector to eliminate unnecessary components, - Flow Inspector to surface dependencies and deprecated features, - Deployment Agent for guided deployment changes, - and a Knowledge Agent that delivers precise, context-aware answers on demand. Together, these agents enable confident change management, faster troubleshooting, and smarter resource usage—freeing teams to focus on innovation rather than infrastructure.",
+    "sourceSheet": "App Connect Agent",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Concert for Z",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "IBM Concert for Z simplifies mainframe operations by aggregating, correlating and contextualizing events and data across Z to help teams make faster, more confident decisions within a single, streamlined solution.",
+    "sourceSheet": "Concert for Z",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Cldy Governance",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "As organizations accelerate cloud adoption, Infrastructure as Code (IaC) has become essential to managing complexity and delivering infrastructure at scale. It enables teams to provision cloud resources faster and more consistently—but without the right governance and automation in place, IaC alone can be risky. Manual workflows, inconsistent execution, and lack of policy enforcement can lead to misconfigurations, non-compliance, and uncontrolled spend. By combining the leading infrastructure automation tool with the top cloud cost management platform, your FinOps and DevOps teams can work together to deliver reliable, compliant, and cost-efficient cloud at scale. Terraform Enterprise (TFE) and HashiCorp Cloud Platform (HCP) Terraform help organizations achieve consistent, automated infrastructure provisioning with policy-based guardrails for secure, scalable deployments. Cloudability complements this by embedding financial accountability throughout the lifecycle—enhancing policy compliance with accurate, commitment-aware cost estimates and delivering near real-time visibility into actual spend. Teams can detect anomalies, validate cost assumptions, and drive smarter decisions post-deployment. Together, they empower organizations to scale infrastructure confidently while staying in control of cloud costs.",
+    "sourceSheet": "Cldy Governance",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Vault Radar Self-Managed",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-10-20",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "HashiCorp",
+    "date": "2026-10-20",
+    "description": "Vault Radar Self-Managed extends HashiCorp’s secret detection and remediation capabilities into customer-controlled environments, enabling security-conscious enterprises to identify, prioritize, and remediate secret sprawl without exposing sensitive data outside their perimeter. Designed for regulated industries and organizations with strict data residency or air-gapped requirements, this offering brings the full power of Vault Radar to on-premises infrastructure. Unlike traditional secret scanning tools that stop at detection, Vault Radar Self-Managed provides a system of record for secret hygiene, correlating discovered credentials, assigning ownership, and orchestrating remediation workflows. Security teams gain a continuously updated inventory of unmanaged secrets across code repositories, collaboration platforms, and cloud environments, along with guided playbooks to accelerate revocation, rotation, and migration into Vault. The solution integrates with Vault Enterprise to streamline the transition from unmanaged to managed secrets, reducing operational friction and improving compliance posture. With support for air-gapped deployments, customizable scanning configurations, and compliance-first reporting aligned to frameworks such as SOC2, PCI, and GDPR, Vault Radar Self-Managed enables enterprises to modernize their security lifecycle while maintaining full control over their data. By shifting from fragmented detection to end-to-end remediation, Vault Radar Self-Managed transforms secret security into a measurable, auditable, and scalable program, helping organizations reduce risk, improve response times, and enforce consistent security practices across the software development lifecycle.",
+    "sourceSheet": "Radar Self Managed",
+    "sourceTimingText": "• Announcement - Oct 2026\n• GA - q1 2027",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Aspera Enterprise WebApps",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "IBM Aspera Enterprise WebApps is a modern, browser-based platform that brings Aspera’s world-leading high-speed data transfer technology into a unified, intuitive web experience. Built on IBM’s patented Fast, Adaptive, Secure Protocol (FASP), it delivers unparalleled performance, enabling organizations to transfer massive files and data sets securely and rapidly across hybrid and multi-cloud environments. The platform simplifies how enterprises move, manage, and automate data at scale — offering flexible self managed deployment options as on-premises and on cloud for IBM Aspera Enterprise. It provides intuitive administration, streamlined workflows, and integration capabilities that empower teams across industries such as media, entertainment, healthcare, energy, manufacturing, and research to collaborate globally. Customers benefit from a reduced total cost of ownership, faster deployment cycles, and a unified user experience across Aspera’s ecosystem. Users report up to 100x faster transfer speeds and over 90% reduction in transfer time. By consolidating multiple legacy applications (Faspex, Shares and Console) into one web-based solution, IBM Aspera Enterprise WebApps represents a key evolution in IBM’s file transfer portfolio — enabling enterprises to move at the speed of innovation.",
+    "sourceSheet": "Aspera Enterprise WebApps",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "OpenSearch on watsonx.data",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-04-22",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "2026-04-22",
+    "description": "OpenSearch on watsonx.data is IBM’s managed, enterprise-ready implementation of OpenSearch, the open-source search and analytics suite. It combines multiple search strategies, such as keyword and semantic search, into a single search pipeline so that teams can deliver more relevant enterprise search, analytics, and AI retrieval over governed enterprise data. It runs inside your watsonx.data environment rather than as a separate search stack, which reduces duplicated data, simplifies operations, and keeps governance and security closer to the data.",
+    "sourceSheet": "OpenSearch",
+    "sourceTimingText": "We will GA with Software availability on April 22. SaaS will be available in June or July.",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Prince",
+    "launchType": "Public Preview",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "Project Prince enables enterprises to confidently build, deploy, secure and scale agentic applications with the trust, governance, and reliability required for mission-critical workloads. Unlike traditional deterministic applications, agentic applications utilize autonomous agents that may produce unpredictable results, creating legal, reputational and operational risk. Today, organisations designing and deploying agentic applications are accumulating massive risk and technical debt by attempting to stitch together disparate, bolt-on solutions for context management, policy enforcement, security, and evaluation to address these risks. This added complexity results in brittle, hard to maintain application infrastructure, and leads to AI pilots and experiments failing to make it to production. Prince replaces discretely chosen, individually licensed and managed add-on solutions and services with enterprise-governed and managed services that provide cross-runtime, platform aware context engineering and authentication services, continuous runtime observability, secure multi-cloud execution, and centralized, enforceable guardrails for agentic applications. Prince combines intelligent platform operations with an AI-native development experience to fundamentally improve how agentic applications are built and operated. The initial release is expected to deliver a client-managed environment of agentic services, enabling enterprises to infuse trust into agentic applications written and delivered using their existing application platforms. Prince will provide an agentic application developer kit which includes MCP Tools and AI Skills enabling AI-assisted development, and bindings for Spring Boot, TypeScript, and Python, along with first-class integrations built into IBM Enterprise Build of Quarkus and WebSphere Liberty.",
+    "sourceSheet": "Project Prince",
+    "sourceTimingText": "TechXchange 2026 - Public Preview",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear positive",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "CP4I Unified Management (UM)",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-06-19",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-06-19",
+    "description": "CP4I UM extends the Platform UI beyond Red Hat OpenShift to support deployment on hyperscaler-managed Kubernetes platforms, enabling enterprises to centrally view and manage integration workloads across distributed hybrid environments. As organizations modernize integration estates across clouds, Kubernetes platforms, regions and VM-based runtimes, operations often become fragmented, increasing administrative complexity and reducing visibility and control. UM addresses this challenge by providing a centralized control plane for operator-based integration workloads across OpenShift, supported Kubernetes platforms and VM-based runtimes such as App Connect. Organizations can standardize operational management across environments while modernizing at their own pace without requiring infrastructure consolidation or major architectural changes. Using lightweight Location Agents, firewall-friendly “Call Home” connectivity, and enterprise-grade MTLS security, UM securely connects distributed environments into a single operational experience. Teams can view, manage, update and govern integrations across clusters and locations from one interface – simplifying lifecycle management and improving operational efficiency across development, test and production environments. As hybrid operations become increasingly critical in the AI era, UM strengthens CP4I’s role as IBM’s strategic hybrid integration platform by helping enterprises simplify complexity, improve governance, and scale integration operations consistently across modern cloud-native and traditional environments.",
+    "sourceSheet": "CP4I UM",
+    "sourceTimingText": "Target announcement date: June 19, 2026. \n\nTarget availability at announcement: GA for UM across OpenShift, supported Kubernetes platforms and VM-based deployments (including App Connect VM-based runtimes) as part of CP4I 16.2.0.",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Use Case Onboarding Optimization in watsonx.governance",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "IBM watsonx.governance Use Case Onboarding Optimization helps organizations accelerate AI adoption by bringing AI governance directly into Slack. As enterprises deploy more AI across their organizations, governance teams face growing volumes of use cases, manual intake processes, duplicate submissions, and time-consuming risk assessments. These challenges create delays between AI ideation and governance review, slowing innovation and increasing operational overhead. Use Case Onboarding Optimization transforms AI use case intake into a conversational experience. Business users describe their proposed AI use case in Slack using natural language, and watsonx.governance guides them through onboarding by asking targeted questions, identifying similar existing use cases, and generating structured governance submissions. The solution performs semantic similarity analysis to help prevent duplicate governance efforts while allowing users to proceed when legitimate differences exist. Once a use case is submitted, watsonx.governance automatically identifies applicable risks across categories such as fairness, privacy, compliance, legal, and operational concerns. These risks are then incorporated into existing governance workflows for review and assessment. By embedding governance into the tools teams already use, Use Case Onboarding Optimization reduces friction, improves submission quality, and enables governance teams to focus on decision-making rather than administrative tasks. The result is faster onboarding, more consistent governance processes, earlier visibility into risks, and a scalable approach to governing AI adoption across the enterprise while maintaining compliance, transparency, and human oversight.",
+    "sourceSheet": "Use case onboarding optimizatio",
+    "sourceTimingText": "22nd June",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Docling as a Service",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-06-17",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "2026-06-17",
+    "description": "Docling as a Service is a managed document-intelligence platform that turns complex, unstructured documents into structured, AI-ready data so teams can build more accurate search, RAG, and agent experiences faster and with less effort. Docling as a Service is designed to reduce the manual effort of preparing enterprise content for downstream AI pipelines and solve the shortcomings of alternative approaches. It goes beyond basic OCR by preserving the structure and meaning of documents, including layout, tables, reading order, and metadata. It produces high-quality outputs in JSON, Markdown, and text, along with RAG-ready chunking and structure that improve retrieval and downstream AI performance. It's also highly efficient to run, delivering faster outputs and lower costs for users compared to alternative solutions. Built on the open-source Docling project, it's offered as a fully managed watsonx service that preserves the developer-friendly experience, offering teams a faster path to value through a simple user experience and API access. Instead of stitching together multiple tools or self-hosting open-source infrastructure, teams can move quickly from raw documents to usable AI inputs resulting in reduced manual document preparation, lower operational overhead, and improved trust in AI outputs.",
+    "sourceSheet": "Docling as a Service",
+    "sourceTimingText": "We are currently in private preview and will talk about Docling at Think and will GA on June 17",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Agentic Control Plane",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "Orchestrate 2.0 is the enterprise control plane for AI agents. As organizations move beyond experimentation with copilots and isolated agents, they face a new challenge: how to operate, govern, optimize, and scale AI safely across the enterprise. Orchestrate addresses this gap. Rather than focusing on building agents, Orchestrate provides the operational backbone that manages agents—regardless of where they were built or which models they use. It delivers end-to-end observability, continuous evaluation, policy-based governance, cost optimization, and multi-agent orchestration across hybrid and multi-cloud environments. Enterprises gain real-time visibility into what agents are doing, what they cost, how they perform, and whether they comply with enterprise standards. Agents can be “stamped” before production use—validated for risk, performance, and compliance. Orchestrate coordinates interactions between multiple agents and systems, ensuring workflows execute efficiently and safely across HR, Finance, IT, Procurement, Sales, and Customer Care. By unifying governance, operations, optimization, and orchestration into a single platform, watsonx Orchestrate transforms AI from experimental pilots into trusted, measurable digital labor. It enables enterprises to scale AI execution—without sacrificing control, security, or ROI.",
+    "sourceSheet": "wxO agentic control plane",
+    "sourceTimingText": "By Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Agentic Data Integration",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-03-10",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q1 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-03-10",
+    "description": "Agentic Data Integration, is a new authoring experience in IBM watsonx.data integration that transforms how organizations design, build, and operate data pipelines. It helps data teams move faster by turning complex, manual integration work into a collaborative effort between humans and AI, without sacrificing control, reliability, or governance. Modern data environments are fragmented and constantly changing. Data engineers spend too much time stitching together systems, maintaining brittle pipelines, and translating loosely defined business requirements into low-level technical configurations. Analysts and business users are often blocked, waiting on engineering cycles just to access the data they need. Agentic data integration addresses these challenges by coordinating specialized AI agents that work together to plan, validate, optimize, and execute data integration workflows. Users describe their intent in natural language rather than stitching flows together in a canvas. The system collaborates with them to design end-to-end pipelines, refine constraints, validate schemas, and generate optimized execution plans across different integration styles and runtimes. This approach accelerates time-to-value, reduces repetitive engineering effort, and helps teams deliver higher-quality data with greater confidence. By providing a low-friction and fast-time-to-value approach to building data pipelines, this will become the leading motion to capture new users, developer advocates, and build traction with Data Integration in Select Territory accounts. The Data Integration agent supports both batch and real-time integration use cases and is designed to evolve over time into a more autonomous, goal-driven system. As it learns from user interactions, metadata, and operational signals, it can proactively optimize pipelines, adapt to change, and surface potential issues before they impact the business. The result is a more scalable, intelligent, and accessible way to move and transform data—turning data integration from a bottleneck into a strategic capability.",
+    "sourceSheet": "Agentic Data Integration",
+    "sourceTimingText": "March 10th for Public  Preview. 2Q for official GA",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "AI Editions for Core Software (fka Project Eliza)",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "",
+    "sourceSheet": "AI Editions for Core Software",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Bob SaaS GA",
+    "launchType": "GA",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "IBM Bob is an enterprise-grade, AI-native development system that orchestrates complex, multi-step engineering work across the entire software development lifecycle. Unlike point AI coding assistants that generate isolated snippets, Bob is an AI development partner that plans, executes, validates, and governs coordinated changes across repositories, CI/CD pipelines, shells, and modernization initiatives, embedding cost control, security, and architectural guardrails directly into engineering workflows.​",
+    "sourceSheet": "Bob SaaS",
+    "sourceTimingText": "46105",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Confluent",
+    "launchType": "Acquisition",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "The Confluent Tableflow integration for watsonx.data enables enterprises to seamlessly consume and query data from Kafka. By converting streaming data into Apache Iceberg tables directly consumable in watsonx.data, clients can unify real‑time pipelines with their analytical and AI workloads, without managing custom ingestion code or complex connectors. This integration accelerates time‑to‑insight, simplifies data engineering, and ensures that enterprise‑grade governance extends from event streams all the way into the lakehouse. Clients gain the ability to automatically materialize Kafka topics into governed, query‑ready tables that AI workloads, analysts, and SQL engines can use instantly. This reduces data latency, improves data cleanliness, and creates a single, consistent view of operational and analytical data.",
+    "sourceSheet": "Confluent",
+    "sourceTimingText": "Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Gala (aka GPU acceleration for IBM watsonx.data ) (aka Better Price-Performance)",
+    "launchType": "GA",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "GPU acceleration for Presto C++ enhances query performance by offloading compute-intensive SQL operations—such as joins, aggregations, filtering, and data decoding—from CPUs to GPUs. By leveraging the massively parallel architecture of GPUs, this approach significantly accelerates analytical workloads, particularly for large-scale data processing. Within IBM watsonx.data Presto C++, GPU acceleration delivers substantial performance improvements, often achieving up to 10X faster query execution. By shifting heavy processing tasks to GPUs, organizations can reduce query latency and enable faster interactive analytics. This is especially valuable for business intelligence (BI), dashboarding, and exploratory data analysis, where speed and responsiveness are critical. Beyond performance gains, GPU acceleration enables better price-performance by maximizing the efficiency of existing infrastructure. Organizations can process more data and run more queries using fewer resources, lowering overall cost per query while improving throughput. Additionally, systems can support more concurrent workloads without sacrificing performance, further increasing utilization and scalability. Overall, GPU acceleration in Presto C++ empowers customers to analyze large datasets more quickly and cost-effectively while maintaining full compatibility with their existing data ecosystem. The result is faster insights, improved productivity, and a more scalable analytics platform—without the need for costly rewrites or system changes.",
+    "sourceSheet": "Project Gala",
+    "sourceTimingText": "Tech Preview (THINK) & GA (Techxchange)",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Data platform (working name)",
+    "launchType": "Preview",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "The IBM Data platform strategy, bringing watsonx.data, watsonx.data integration, watsonx.data intelligence, context capabilities, and Confluent into a clearer, persona-led platform motion. The goal is to help enterprises activate trusted data across their full hybrid data estate, not force every workload, data product, agent, or application into one vendor control plane. This positions IBM Data as the open, governed, hybrid data layer that connects, governs, optimizes, and makes enterprise data context-ready across existing platforms, clouds, applications, systems of record, documents, and real-time streams. With Confluent included in Phase 2, IBM can more directly connect real-time business events to governed context for AI agents, analytics, applications, and operational workflows. The platform story is organized around five GTM motions: connect and activate data where it lives, governed data foundation, real-time context ready for AI, workload price-performance, and trusted data products and reuse. Together, these motions give sellers a practical way to start with a customer's immediate job to be done, then expand into broader IBM Data value.",
+    "sourceSheet": "Data Platform",
+    "sourceTimingText": "Target announcement window 2H 2026, aligned to TechXchange or another appropriate marquee moment. Target availability at announcement: TBD, likely a combination of current sellable capabilities, new integrated platform packaging / commercial motions, Confluent-enabled real-time context, and selected roadmap or preview capabilities.",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Concert (product) & HCP Terraform powered by Project Infragraph",
+    "launchType": "Announcement",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "HCP Terraform with its new platform service Project Infragraph and Concert together break down the biggest silos in IT by unifying the intricacies of infrastructure, network, and applications into a single, shared view. Infragraph within HCP Terraform serves as the data and knowledge layer, discovering and correlating infrastructure, network, application, and dependency data from cloud platforms, infrastructure as code, Kubernetes, and enterprise systems. The resulting resource graph goes beyond static inventories to capture real relationships, lineage, and change over time, making it possible to understand how decisions in one domain propagate across the entire system. Concert builds on this unified foundation to merge infrastructure-centric operations with application-centric risk and resilience management. By combining Infragraph’s deep topology and network context with Concert’s application intelligence, security posture, and workflow automation into HCP Terraform, teams can move past fragmented tools and siloed perspectives. AI-powered agents continuously analyze the graph to understand cause and effect across infrastructure, networks, and applications, identify gaps between observed and desired states, and prioritize issues based on true business and operational impact rather than isolated alerts or severity scores. The integration closes the loop from insight to action. Concert translates understanding into automated remediation through HCP Terraform workflows, infrastructure as code, and platform automation, enabling teams to address vulnerabilities, misconfigurations, resilience risks, and cost inefficiencies at scale. The result is a continuously updated, end-to-end view of the system that aligns platform, network, SRE, security, and FinOps teams around a single source of truth, reduces manual handoffs and operational toil, improves release predictability, and enables proactive, automated risk reduction across the enterprise.",
+    "sourceSheet": "Infragraph GA&Concert (product)",
+    "sourceTimingText": "Platform Engineers and Cloud Platform Teams\nThey use Infragraph within HCP Terraform to understand the full infrastructure estate, relationships, drift, and lineage, and rely on Concert and HCP Terraform to enforce golden patterns, automate remediation, and scale best practices across teams.\n\nSite Reliability Engineers and Operations Teams\nSREs use the unified graph and Concert insights to understand cause and effect during incidents, reduce alert noise, perform faster root cause analysis, and proactively prevent outages through automated resilience and remediation workflows.\n\nApplication Security and Risk Teams\nSecurity engineers and AppSec teams use Concert, enriched by Infragraph context from HCP Terraform, to prioritize vulnerabilities, misconfigurations, and certificate issues based on real exposure and blast radius rather than isolated CVEs.",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Concert platform",
+    "launchType": "GA",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Security / Governance",
+    "date": "TBD",
+    "description": "IBM Concert is an enterprise agentic IT operations platform built for hybrid and multi-cloud environments. It combines unified operational intelligence with governed, cross-domain execution to help organizations move from fragmented monitoring to accountable, policy-bound action to drive proactive resileince. Concert unifies application, infrastructure, network, DNS, cost, and risk signals into a shared operational context that reflects real system dependencies and business impact. Cross-stack, domain-aware operational AI agents continuously interpret this context, assess operational and resilience risk, and coordinate controlled actions across teams and toolsets. Rather than simply surfacing insights, Concert applies execution-grade intelligence to drive remediation, optimization, and resilience workflows with human oversight and configurable guardrails. Concert brings operational data together through a common data layer that connects performance telemetry, infrastructure state, risk exposure, and cost insights across the environment. With this shared operational context, AI agents analyze signals across applications, infrastructure, and network to recommend and coordinate actions with human oversight. The result is faster incident resolution, stronger service continuity, greater change confidence, and more predictable performance and spend across hybrid environments. By bringing these capabilities together on a common operational foundation, Concert unlocks new ways to run and continuously improve IT operations, including: - Automatically generate and deploy production code fixes for incidents - Continuously detect infrastructure drift and hidden operational risk - Ensure AI workloads get GPUs when and where they are needed Built on an open, enterprise-grade foundation, Concert integrates across existing observability, optimization, and third-party ecosystems without requiring tool consolidation or model lock-in. Organizations can adopt agentic capabilities incrementally, maintaining control while modernizing operations for greater resilience, efficiency, and scale.",
+    "sourceSheet": "Concert platform",
+    "sourceTimingText": "46146",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Content Cortex (formerly Content One)",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "IBM Content One is an agentic content services platform that helps enterprises unlock the value of unstructured content in mission-critical, document-intensive operations. It reduces cycle times and manual effort across workflows such as onboarding, claims, and investigations by making content discoverable, governed, and AI-ready. Many organizations struggle to operationalize AI on content due to fragmented repositories and inconsistent context. Content One addresses this with a unified governance layer that connects content, security, records management, and workflow, ensuring AI agents operate within defined context boundaries. Actions are permissioned, logged, and reviewable to provide traceability and compliance by design. In addition to end-user productivity, Content One applies agents to the administrative experience to strengthen operational integrity, improving governance consistency and system reliability as deployments scale. Why now: As enterprises move from GenAI pilots to production-scale agents, IBM uniquely enables modernization of existing content estates without disruptive rip-and-replace migrations.",
+    "sourceSheet": "IBM Content Cortex",
+    "sourceTimingText": "23rd June",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Context",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "Context on watsonx.data is the enterprise intelligence layer that enables AI agents to reason accurately within a specific business environment. Most AI initiatives stall not because data is unavailable, but because AI does not understand what that data means inside the organization. It lacks business definitions, lineage, governance rules, cross-system relationships, and institutional knowledge. Without that context, AI produces answers that sound confident but cannot be trusted. Context transforms fragmented enterprise systems into a living context graph that synthesizes structured data (CRMs, ERPs, warehouses) and unstructured content (documents, emails, policies) into unified, queryable intelligence — without requiring data movement. It captures meaning (business glossary and semantics), trust (lineage and quality signals), relationships across systems, governance and policy constraints, domain logic, and temporal awareness. OpenSearch makes this intelligence findable across structured and unstructured sources, and OpenRAG delivers the right context to the right AI agent at the right moment. The result is AI that does not just retrieve information, but reasons with it the way an experienced analyst would — understanding what happened, why it happened, and what to do next. Context provides the architectural foundation for trusted, governed agentic AI at enterprise scale. As enterprises deploy AI agents into core workflows, the constraint is no longer model intelligence — it is context. AI systems must understand which data is authoritative, governed, current, and permissible before they can generate outcomes enterprises can defend. Context on watsonx.data transforms fragmented enterprise systems into a living context graph that synthesizes structured data (CRMs, ERPs, warehouses) and unstructured content (documents, emails, meeting notes) into unified, queryable intelligence — without requiring data movement.",
+    "sourceSheet": "Context",
+    "sourceTimingText": "Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM DataPower Interact Gateway (fka IBM AI Gateway)",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "An enterprise integration layer for governing AI execution and traffic across APIs, systems, and workflows. Built for production-scale AI, it extends existing integration platforms to provide consistent control, visibility, and policy enforcement—without fragmenting architectures or introducing parallel governance models. As organizations embed models, tools, and agents into critical processes, AI increasingly interacts directly with enterprise APIs, data services, and backend systems. This interaction layer—where requests are routed, tools are invoked, and actions are executed—is where risk, cost, and reliability surface. Rather than introducing a standalone AI gateway, this approach brings AI inside the existing API and integration control plane, ensuring consistent governance across REST APIs, event-driven flows, MCP endpoints, and emerging A2A patterns. By converging API management and AI execution, enterprises can publish and manage MCP tools using the same lifecycle discipline applied to APIs—versioning, policy enforcement, traffic management, and observability. A2A interactions are governed through shared runtime controls, preventing shadow integrations and inconsistent access paths. Centralized monitoring provides visibility into AI traffic, usage patterns, and policy adherence across hybrid environments. This integration-native model enables teams to reuse what they have already built—turning existing APIs and workflows into AI-ready capabilities without duplicating governance infrastructure. Security policies, rate limits, authentication, and audit mechanisms extend naturally to AI execution, ensuring production-grade confidence from pilot to scale. The result is unified runtime AI control: a consistent, enterprise-grade layer that governs models, tools, MCP services, and A2A interactions across systems—supporting scalable AI adoption without architectural sprawl or cloud lock-in.",
+    "sourceSheet": "IBM DataPower Interact Gateway",
+    "sourceTimingText": "Rolling: brief analysts April, tease in May, full coordinated launch in June",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Cyber Fraud",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "IBM Cyber Fraud is an advanced fraud investigation platform designed to help financial institutions detect, investigate, and respond to increasingly sophisticated cyber-enabled fraud. As digital banking and payments expand, financial institutions face growing fraud losses, fragmented data sources, and investigation teams that struggle to keep pace with rising alert volumes. IBM Cyber Fraud addresses these challenges by using Agentic AI to accelerate investigations, automate complex analysis, and unify fraud data across multiple systems. Built on IBM’s trusted technology stack, including watsonx.ai, the platform introduces an intelligent investigation environment that enables analysts to conduct natural-language investigations across multiple data sources. Through the Investigation Center, investigators can query and analyze alerts using conversational AI, rapidly uncovering patterns and relationships that would traditionally require hours or days of manual work. The Operations Studio further enhances productivity by automating repetitive investigation tasks and recommending next best actions, allowing teams to focus on high-risk cases rather than manual data gathering. IBM Cyber Fraud integrates seamlessly with existing IBM fraud detection and security systems such as Trusteer and Safer Payments, as well as with non-IBM software such as Core Banking, CRM, external intelligence service providers and more. By connecting previously siloed data sources and orchestrating investigative workflows, the platform dramatically reduces investigation time while improving detection accuracy. For large to medium financial institutions, this capability can significantly increase investigator productivity and reduce operational costs while preventing substantial fraud losses. ￼ Designed for enterprise deployment, IBM Cyber Fraud can run on OpenShift or virtual machine environments, enabling banks to comply with regional data and security requirements. The platform represents a major step toward the future of fraud operations—where AI-driven agents assist analysts, automate investigations, and help financial institutions stay ahead of rapidly evolving cyber fraud threats.",
+    "sourceSheet": "IBM Cyber Fraud",
+    "sourceTimingText": "Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Infragraph Public Preview (via HCP Terraform)",
+    "launchType": "Public Preview",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "At Think 2026, IBM is announcing the public preview of HCP Terraform powered by Project Infragraph, a new federated infrastructure intelligence capability within the HashiCorp Cloud Platform (HCP). Project Infragraph introduces an event-driven, federated infrastructure knowledge graph designed to provide real-time, unified visibility across hybrid and multi-cloud environments. Delivered initially through HCP Terraform, it establishes a dynamic system of record for infrastructure — connecting previously siloed data across cloud providers, IaC workflows, security tooling, and operational platforms. Enterprise hybrid environments are increasingly fragmented, creating blind spots across compliance, drift management, patching, auditing, and remediation workflows. Without a continuously updated, authoritative infrastructure view, operations remain reactive, manual, and costly. Project Infragraph addresses this challenge by creating a unified infrastructure data layer that enables AI-driven automation, intelligent querying through natural language, and cross-product workflows across HCP and the broader IBM Hybrid Cloud portfolio. Initially available to paid HCP Terraform customers, the platform will support connectors including Azure, GCP, HCP Vault Radar, and VCS integrations (GitHub and GitLab), with expansion planned across the IBM and Red Hat portfolios. This launch represents a foundational step toward enabling Hybrid Operations in the AI Era — transforming infrastructure from fragmented state tracking into an intelligent, automated control plane.",
+    "sourceSheet": "Infragraph Public Preview",
+    "sourceTimingText": "Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Meridian (fka Project Madrone)",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Note: Project Madrone is currently under NDA and is finalizing the offering name. Project Madrone is the trusted agentic control plane for enterprise infrastructure, automating deployment, security, and governance across data centers and sovereign clouds, in minutes not months. Madrone makes agentic, sovereign data centers practical at enterprise scale, by establishing a policy‑controlled coordination layer that orchestrates infrastructure and security lifecycle automation. Together, the HashiCorp products (including Terraform and Vault) form the modular foundation for the integration of additional IBM and third party products. Madrone connects seamlessly into the broader ecosystems clients already own, across infrastructure, software, and external vendors, rather than requiring a fixed or closed architecture. Mainframes remain the backbone for the world’s most critical transactions and the authoritative system of record and therefore IBM Z and LinuxONE are the first proof points for Project Madrone. Z is the highest-trust platform in the world, and Madrone turns that trust into the control plane for agentic AI. Z is the reference implementation for sovereign agentic infrastructure because that is where customers see the greatest need and value to employ the range of HashiCorp products. With Madrone, we elevate Z and LinuxONE to a first‑class participant in modern, agentic infrastructure, delivering governance in the form of sovereign data, audit readiness, and AI guardrails. This allows enterprises to increase the speed they deliver new capabilities to the market through automation‑at‑approval, shifting timelines from months‑to‑minutes. This is the fastest path to cloud‑parity workflows on the platform clients already trust most.",
+    "sourceSheet": "IBM Meridian",
+    "sourceTimingText": "46146",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "OpenRAG",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-03-09",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q1 2026",
+    "portfolio": "watsonx / AI",
+    "date": "2026-03-09",
+    "description": "OpenRAG is an open, agentic search stack designed to help organizations unlock enterprise knowledge for AI. It brings together best-of-breed open-source technologies into a composable foundation that enables AI to work intelligently across real organizational data—without forcing architectural change or vendor lock-in. Teams can move from zero to a working agentic RAG solution in minutes, not months. Traditional RAG approaches rely on rigid, one-shot retrieval pipelines that struggle with complex questions, fragmented data, and enterprise controls. OpenRAG takes a different approach. It introduces agentic intelligence, allowing AI to understand intent, adapt retrieval strategies, and reason across multiple sources and steps—producing more reliable, grounded outcomes for real business workflows. OpenRAG is open and composable by design. Organizations can mix and match retrieval, ranking, and reasoning components, evolve their approach over time, and integrate with existing systems rather than rebuilding from scratch. This flexibility makes it easy to get started while preserving long-term architectural choice. When delivered on watsonx.data, OpenRAG becomes an out-of-the-box solution that accelerates adoption and shortens time to value, while inheriting the governance, security, and operational controls required to scale confidently. watsonx.data provides the enterprise foundation that allows agentic AI to move beyond pilots and support real production use. Together, OpenRAG and watsonx.data enable AI to do more than retrieve information. They allow AI to reason over enterprise knowledge and deliver trusted, actionable outcomes—quickly, flexibly, and at scale.",
+    "sourceSheet": "OpenRAG",
+    "sourceTimingText": "We are first announcing OpenRAG as a feature coming to watsonx.data at the Gartner Data and Analytics Summit, March 9-11",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Infragraph GA (via HCP Terraform)",
+    "launchType": "Announcement",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "At IBM TechXchange/Hashiconf 2026, IBM is announcing the GA of HCP Terraform powered by Project Infragraph, a new federated infrastructure intelligence capability within the HashiCorp Cloud Platform (HCP). Project Infragraph introduces an event-driven, federated infrastructure knowledge graph designed to provide real-time, unified visibility across hybrid and multi-cloud environments. Delivered initially through HCP Terraform, it establishes a dynamic system of record for infrastructure — connecting previously siloed data across cloud providers, IaC workflows, security tooling, and operational platforms. Enterprise hybrid environments are increasingly fragmented, creating blind spots across compliance, drift management, patching, auditing, and remediation workflows. Without a continuously updated, authoritative infrastructure view, operations remain reactive, manual, and costly. Project Infragraph addresses this challenge by creating a unified infrastructure data layer that enables AI-driven automation, intelligent querying through natural language, and cross-product workflows across HCP and the broader IBM Hybrid Cloud portfolio. Initially available to paid HCP Terraform customers, the platform will support connectors including Azure, GCP, HCP Vault Radar, and VCS integrations (GitHub and GitLab), with expansion planned across the IBM and Red Hat portfolios. This launch represents a foundational step toward enabling Hybrid Operations in the AI Era — transforming infrastructure from fragmented state tracking into an intelligent, automated control plane.",
+    "sourceSheet": "Infragraph GA (October)",
+    "sourceTimingText": "Think 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Solis",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "Project Solis is an IBM-wide initiative to deliver unified, cross-product experiences through deep inter-product integration, and to enable agentic AI workflows across IBM Software. As enterprises operate in a hybrid reality, critical work spans applications, data, and infrastructure across distributed environments. Teams still chase context across disconnected tools, rebuild one-off integrations, and navigate procurement hurdles to extend automation across domains. Project Solis reduces this integration tax and swivel-chair work by making IBM product capabilities easier to discover, combine, and execute as cohesive workflows. It provides a unified experience surface, including a shared shell, console, and catalog, plus Sidekick, an intent-to-action assistant that can recommend, guide, and coordinate multi-step workflows across participating IBM products. Project Solis is also designed for the next shift in enterprise operations: AI agents will handle an increasing share of work that is currently done by humans. For agents to be effective at solving real-world IT problems, they must be able to use multiple product capabilities together, consistently and safely, without custom integration for every workflow. Under the hood, Project Solis leverages shared identity, provisioning, and metering services, common experience components, and a federated approach to data and actions so products can evolve independently while customers avoid forced migrations. The result is a foundation for repeatable cross-domain workflows that scale across IBM’s portfolio.",
+    "sourceSheet": "Project Solis",
+    "sourceTimingText": "46146",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Sovereign Core",
+    "launchType": "GA",
+    "tier": "Tier 1",
+    "announcementDate": "2026-05-04",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Security / Governance",
+    "date": "2026-05-04",
+    "description": "IBM Sovereign Core is AI-ready, sovereign-by-design software that enables service providers, enterprises and governments to deploy hybrid cloud and AI workloads with verifiable control, compliance and operational autonomy. Utilising open source from both Red Hat and IBM alongside IBM’s hybrid cloud architecture, IBM Sovereign Core embeds sovereignty controls directly into the software stack - across infrastructure, platform, data, and AI layers. It supports clients to meet regulatory mandates such as GDPR, EU AI Act, NIS2, DORA, and emerging sovereign cloud certification frameworks (such as EUCS), while maintaining flexibility, workload portability, and ecosystem openness. IBM Sovereign Core is architected for client control by design - allowing enterprises to define residency, access, encryption, operational jurisdiction, and AI governance policies across distributed environments. Clients can deploy in their own data centers, cloud providers, or partner environments while preserving transparency and auditability. As AI adoption accelerates, sovereignty requirements expand to encompass model governance, algorithm transparency and operational independence. IBM Sovereign Core uniquely integrates AI lifecycle governance, secure infrastructure, confidential computing, and policy enforcement into a unified architecture. It ensures organizations can innovate with AI confidently, address regulatory risk, prevent vendor lock-in, and maintain strategic control over their data and digital assets - without sacrificing modernization speed.",
+    "sourceSheet": "Sovereign Core",
+    "sourceTimingText": "May 4, 2026 (Think)",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM SQL Data Insights Pro",
+    "launchType": "TBD",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Data & AI",
+    "date": "TBD",
+    "description": "SQL Data Insights Pro is a next-generation AI-powered solution designed to unlock deeper intelligence from Db2 for z/OS and IBM Z data. It builds upon the existing SQL Data Insights (SQL DI) capability by adding support for unstructured data. This allows organizations to analyze both structured and unstructured data together, uncovering patterns and relationships that traditional methods cannot. The solution is optimized for IBM Z hardware, leveraging the Telum I, II/ zAIU technology and z16/z17 architecture for accelerated performance. It enables business users and DBAs to run AI-powered queries using familiar SQL - this solution is mainly for business analysts, app developers, and DBAs and does not need AI skills. It supports incremental training, reducing the CPU impact on production systems. The product is expected to be a cornerstone of IBM’s z Stack AI strategy and is slated for general availability on March 20, 2026. Key benefits include faster decision-making, lower cost and complexity, and enterprise-grade security and compliance. SQL DI Pro is particularly relevant for financial services industries such as banking, insurance, and finance, where it can be used for applications like mutual fund analysis, high-risk claims detection, and customer churn prevention. The solution is designed to be scalable and reliable, making it suitable for mission-critical workloads. Overall, SQL Data Insights Pro aims to address the data and skill challenges that enterprises face when implementing AI, by bringing AI directly to the data and lowering the skill barrier for users.",
+    "sourceSheet": "IBM SQL Data Insights Pro",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Z Database Assistant (fka Project Aura)",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "2026-06-05",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Data & AI",
+    "date": "2026-06-05",
+    "description": "IBM Z Database Genius re-imagines the DBA experience through a unified, intelligent workspace serving as an AI and Agentic force multiplier for every DBA. It addresses the biggest challenges Db2 and IMS DBAs face by simplifying how both system and application DBAs run, monitor, and optimize their databases across on-premises, multi-sysplex environments – without increasing workload or risk. This AI-powered command and control center is where DBAs can monitor performance in real time, automate house-keeping tasks, troubleshoot issues faster with guided insights, and fine-tune queries and configurations for peak efficiency. It is a single plane of glass entry point for DBAs looking to manage their IBM Z Db2 and IMS database instances and optimize their applications through AI-infused advisory functions. Our users can monitor database specific health metrics, such as identifying database objects that require attention and buffer pool tunings. Ultimately, we are providing intelligent, automated database administration that removes operational friction and simplifies the management of Db2 and IMS databases - enabling IBM Z data to power AI adoption at scale.",
+    "sourceSheet": "IBM Z Database Assistant",
+    "sourceTimingText": "June 5th, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM zSecure Secret Manager (fka Maestro)",
+    "launchType": "TBD",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "IBM zSecure Access extends and augments the power of RACF, integrating with HashiCorp Vault for certificate management and future secret management as well. IBM zSecure Access provides command verification and CICS environment for RACF commands, with a custom user experience that generates artifacts eligible for automation.",
+    "sourceSheet": "IBM zSecure Secret Manager",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "MCP-based Platform Capabilities for watsonx.data",
+    "launchType": "Announcement",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "watsonx.data MCP-based Platform Capabilities introduce a new way to operate data platforms in the era of AI agents. As organizations adopt AI-driven workflows, traditional interfaces such as dashboards, SQL, and APIs create friction for integrating data into agent-based systems. AI agents require a standardized and contextual way to discover and interact with platform capabilities. With the introduction of Model Context Protocol (MCP) support in watsonx.data 2.3.2, core lakehouse capabilities can now be exposed as structured, discoverable tools. This enables agents to programmatically access data, metadata, and platform operations through a consistent and governed interface. This initial release includes capabilities for data discovery, query execution, controlled write operations, Spark job management, data ingestion, and engine lifecycle operations. All interactions are enforced by watsonx.data core services, ensuring alignment with existing security, access control, and auditing policies. By adopting MCP, customers can integrate watsonx.data into agent workflows, copilots, and automation frameworks without relying on custom API integrations. This reduces integration complexity and enables more dynamic, multi-step data workflows driven by AI agents. These capabilities establish the foundation for watsonx.data to evolve into an agent-ready lakehouse platform, designed to support both human and AI-driven interaction models.",
+    "sourceSheet": "WXD MCP Server",
+    "sourceTimingText": "SaaS (April) & SW (June)",
+    "extractionNotes": {
+      "nfiNpiReason": "2/3 NPI criteria appear negative",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Bob Premium Package for i",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-05-21",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "2026-06-24",
+    "description": "The IBM Bob Premium Package for i is an AI-powered development experience built specificially for IBM i teams that need to modernize applications faster, reduce operational risk, and improve developer productivity. Unlike generic AI coding assistants, the Premium Package for i is designed with a deep understanding of IBM i technologies, including RPG, CL, DDS, SQL, application dependencies, and IBM i development workflows. It extends the capabilities of IBM Bob by providing direct connectivity to IBM i environments, allowing developers to read, write, analyze, test, and compile code with a unified experience. The solution helps organizations address some of the most pressing challenges facing IBM i development teams today, including aging developer workforces, knowledge transfer gaps, complex legacy applications, and growing modernization backlogs. With curated IBM i-specific AI skills and agentic workflows, developers can explain complex RPG programs in natural language, convert fixed-format RPG to modern free-format RPG, generate documentation directly from source code, create unit tests, identify dependencies, and refactor applications with greater confidence and consistency. By grounding AI assistance in real IBM i application context, the Premium Package for i delivers more accurate recommendations and predictable results than general-purpose AI tools. Developers spend less time deciphering legacy code and more time delivering innovation, while IT leaders gain a practical path to modernization without sacrificing reliability or business continuity. The Premium Package for i also accelerates onboarding by transforming undocumented business logic into accessible knowledge, helping new developers become productive more quickly while preserving critical institutional expertise. Ultimately, IBM Bob Premium Package for i enables organizations to modernize IBM i applications faster, improve software quality, and scale development teams without increasing headcount.",
+    "sourceSheet": "IBM Bob Premium Package for i",
+    "sourceTimingText": "Announced: May 21st, 2026 GA: June 24th, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Bob On-Prem",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-10-01",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-10-01",
+    "description": "IBM Bob On-Prem extends the power of IBM Bob, IBM’s AI-powered development partner, into customer-controlled environments, enabling organizations to accelerate software delivery, modernization, and engineering productivity while maintaining complete control over their infrastructure, data, and governance. Built on the same enterprise-grade capabilities as Bob SaaS, Bob On-Prem orchestrates work across the software development lifecycle—from planning and coding to testing, deployment, and modernization—while integrating seamlessly into existing, complex enterprise environments. Designed specifically for highly regulated industries such as financial services, government, defense, healthcare, telecommunications, and critical infrastructure, Bob On-Prem removes one of the largest barriers to AI adoption: the inability to move sensitive workloads into hybrid environments due to security, compliance, sovereignty, governance, or internal policy requirements. Organizations can deploy Bob within their own data centers, private clouds, sovereign cloud environments, or air-gapped infrastructures while maintaining full ownership of their data, access controls, and operational policies. The value of Bob On-Prem extends beyond local deployment. It enables enterprises to bring frontier AI capabilities directly into their controlled environments, combining advanced AI models with IBM’s enterprise tooling, governance frameworks, security controls, and deep integration across the software lifecycle. Customers gain access to leading AI innovation without compromising quslity, regulatory requirements or operational standards. As part of IBM’s broader hybrid and open AI strategy, Bob On-Prem bridges the gap between cutting-edge AI innovation and enterprise operational realities. Through partnerships with leading model and infrastructure providers, organizations can leverage best-in-class AI models alongside IBM’s trusted governance, observability, compliance, and enterprise capabilities. The result is a secure, enterprise-ready AI development platform that delivers the benefits of SaaS and On-Prem while providing the control, flexibility, and confidence required to modernize and scale software development in the world’s most mission-critical and demanding environments.",
+    "sourceSheet": "Bob On-Prem",
+    "sourceTimingText": "GA - October 1, 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear positive",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Premium Packages: IBM Bob Premium Package for i, IBM Bob Premium Package for Z, IBM Bob Premium Package for Java",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-06-24",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "2026-07-09",
+    "description": "IBM Bob Premium Packages extend IBM Bob with purpose-built modernization capabilities for Java, IBM i, and IBM Z- the enterprise platforms that run business-critical applications. IBM Bob is an AI-powered development partner that helps enterprise software teams plan, execute, validate, and govern multi-step software development and modernization tasks across the SDLC. The Premium Packages help enterprises modernize faster, safer, and with more control by combining prebuilt workflows and modes, domain expertise, IBM ecosystem connectivity, domain-specific security, and cost and quality optimizations. The Java Premium Package supports Java version upgrades, UI modernization, dependency remediation, security improvements, and Liberty replatforming. The IBM i Premium Package supports RPG modernization, DDS to DDL conversion, business-rule extraction, database modernization, SQL optimization, and native IBM i workflows. The IBM Z Premium Package supports mainframe application understanding, dependency analysis, business-context awareness, Z Architect Mode, Z Code Mode, and governed modernization across complex IBM Z environments. These packages address one of the biggest challenges facing enterprise IT: how to modernize critical systems without disrupting the business. Legacy complexity, shrinking platform expertise, undocumented business logic, and operational risk slow modernization efforts. IBM Bob Premium Packages help teams understand systems before making changes, preserve institutional knowledge, refactor and transform code incrementally, validate outcomes, and apply governance and human review throughout the process. Together, the Premium Packages position IBM Bob as an enterprise modernization partner — not another coding assistant — helping clients reduce technical debt, improve developer productivity, lower modernization risk, and accelerate time to value.",
+    "sourceSheet": "Bob Premium Packages",
+    "sourceTimingText": "Product GA target date: June 24, 2026.\nMarketing announcement target date: July 9, 2026.",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Bob 2.0",
+    "launchType": "TBD",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "",
+    "sourceSheet": "Bob 2.0",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Apptio Intelligent Forecasting",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "IBM Apptio Planning Intelligent Forecasting introduces an AI-powered approach to forecasting IT spend, helping teams move beyond spreadsheet-based processes and toward automated, adaptive forecasting. Intelligent Forecasting is currently available for Other Expenses, with additional line item types (Labor, Labor Activity, and Contracts) planned for release later in H1 2026. Powered by IBM watsonx advanced forecasting models and machine learning, Intelligent Forecasting learns from historical spend patterns and generates forward-looking projections that evolve as spending behavior changes. Key benefits include: 1. Reduced manual effort: Replace spreadsheet-driven processes and subjective assumptions with automated, system-generated forecasts. 2. Improved accuracy and insight: Forecasts dynamically adjust based on historical trends, while outlier detection flags unusual variances that could impact forecast reliability. 3. Greater transparency and confidence: Transparent model selection, explainable forecasts, and visibility into anomalies provide a stronger foundation for IT budgeting, forecasting, and strategic planning.",
+    "sourceSheet": "Apptio Intelligent Forecasting",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Apptio Report Studio",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "",
+    "sourceSheet": "Apptio Report Studio",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Concert AI Agents",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Concert",
+    "date": "TBD",
+    "description": "Concert helps teams eliminate manual effort and improve productivity, while reducing risk and preventing outages",
+    "sourceSheet": "Concert AI Agents",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Concert for Z (inclusive of Z Observability)",
+    "launchType": "Announcement",
+    "tier": "Tier 3",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "AI-powered agent enhance mainframe operations by enabling operators to investigate anomalous events through natural language interactions, eliminating the need for complex manual queries. Operators can quickly analyse WLM performance issues, understand impacts on service class priorities and goals, and gain valuable insights into CICS transaction performance and region health. This accelerates root cause analysis, improves decision making, and enables proactive issue resolution, ultimately enhancing system reliability and service quality.",
+    "sourceSheet": "Concert for Z enhancements",
+    "sourceTimingText": "Already delviered the first release",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Context Forge",
+    "launchType": "TBD",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "As organizations adopt agentic automation, the number of MCP servers grows, creating a new integration challenge: fragmented endpoints, inconsistent access controls, and limited visibility. The MCP ContextForge provides a unified, secure, and governed access layer between AI agents and enterprise systems. IBM ContextForge is an open-source gateway, proxy, and registry that federates Model Context Protocol (MCP). It is designed to unify various MCP servers and traditional REST APIs under a single, managed endpoint for AI clients, providing centralized authentication, virtual MCP servers, and observability.",
+    "sourceSheet": "Context Forge",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Cloud Pak for Integration Agent - in Public Preview",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "AI-powered operational health and troubleshooting for CP4I clusters—on-demand, in natural language. Transform clients' CP4I experience, improve administrator productivity, and enhance customer satisfaction.",
+    "sourceSheet": "CP4I Health Check Agent",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Db2 Genius Hub",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Data & AI",
+    "date": "TBD",
+    "description": "IBM Db2 Genius Hub is an agentic-first database management experience designed to modernize how enterprises operate Db2 at scale. As database environments grow in size, complexity, and change velocity, traditional operating models based on dashboards, alerts, and manual playbooks are no longer sufficient. Db2 Genius Hub addresses this challenge by embedding agentic intelligence directly into the Db2 management experience, enabling the system to continuously monitor, reason, and respond across fleets of Db2 databases. Db2 Genius Hub brings together proactive insights, agentic workflows, and human-governed automation in a single, integrated operational experience. Rather than requiring database teams to constantly observe metrics, diagnose issues, and react after problems occur, the platform proactively maintains system health, identifies emerging risks, and guides response through contextual explanations and recommended next steps. The capabilities of Db2 Genius Hub are organized across three core operational areas: agentic maintenance, which automates recurring tasks such as updates, patching, performance optimization, and recovery; agentic healing, which detects anomalies and prevents issues before they impact users; and agentic response, which accelerates time to resolution through what-changed analysis and multi-step investigation. Db2 Genius Hub operates autonomously where actions are safe and well-bounded, while deliberately engaging human judgment when required. This human-in-the-loop approach allows enterprises to adopt autonomous capabilities at their own pace while maintaining governance, transparency, and control. As the first milestone in the IBM Db2 Genius era, Db2 Genius Hub lays the foundation for a new, agent-native operating model for enterprise database management.",
+    "sourceSheet": "Db2 Genius Hub",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Decision Intelligence",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Data & AI",
+    "date": "TBD",
+    "description": "IBM Decision Intelligence is the next evolution of IBM Decision Automation designed to operationalize AI while ensuring full compliance with business policies. It accelerates time-to-value by using an AI Assistant to build and enrich decisions from business policy documents With ML predictions from historical data, Gen AI for unstructured data, and deterministic rules for policy adherence, this delivers faster context-aware decisions with agility to adapt at speed to changing business priorities without compromising compliance. A feedback loop enables decision agents to recommend changes aligned with desired business outcomes.(Roadmap) It provides decision tools, via MCP servers, that can be used to create custom Agentic Solutions",
+    "sourceSheet": "Decision Intel",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Envizi Emissions",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "IBM Envizi Emissions API is a flexible tool for calculating GHG emissions. It integrates easily into existing workflows via APIs or spreadsheet plug-ins, enabling real-time, auditable emissions calculations. Built for flexibility, it helps organizations perform carbon calculation.",
+    "sourceSheet": "Envizi Emissions",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Instana Agentic AI",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "IBM Instana provides intelligent incident investigation, powered by agentic AI, for faster, more comprehensive and more accurate root cause analysis.",
+    "sourceSheet": "Instana agentic AI",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Intelligent IOE",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Security / Governance",
+    "date": "TBD",
+    "description": "IBM Observability Solutions offers a flexible, modular approach to IT operations that empower teams to deliver continuous service availability, proactive application health, and optimized resource efficiency. Built for hybrid cloud environments, it ensures observability, resilience, compliance, and cost control through an intelligent, integrated experience.​ By embedding intelligent automation and real-time analytics into day-to-day operations, IBM Observability Solutions helps teams detect and resolve issues before they impact the business. Its modular design means teams can adopt only the capabilities they need—scaling as their environment evolves.​ With shared data, integrated identity, and transparent AI at its core, IBM brings deep expertise across the open ecosystem of tools and teams to accelerate understanding and impact. It orchestrates timely, accurate, context-aware responses, reduces operational risk, and enables confident, data-driven decisions.​ The result: simplified operations, smarter workflows, and IT that’s aligned to drive business value—not just keep the lights on. This is more than IT Ops. It’s AI-powered operational intelligence—built for what’s next.",
+    "sourceSheet": "Intelligent IOE",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Mainframe TCO",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "IBM Z / Mainframe",
+    "date": "TBD",
+    "description": "A purpose-built solution that delivers a clear, defensible view of mainframe costs, enabling accurate cost allocation, comprehensive utilization tracking, and data-driven decision making. IBM Apptio Mainframe TCO supports any mainframe data source and when paired with IBM Z IntelliMagic Vision for z/OS, these insights are enriched with structured performance and workload intelligence and 360° view of mainframe economics.",
+    "sourceSheet": "Mainframe TCO",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Maui",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Data & AI",
+    "date": "TBD",
+    "description": "Project MAUI is an IBM application development platform designed to help enterprises securely build, deploy, and operate Cloud Native, AI infused applications and multi-agent systems across hybrid and multi-cloud environments. Targeting the pro-code Java developer, it addresses the challenges of trust, security, cost and governance in non-deterministic AI systems, particularly where sensitive data, regulatory requirements, and unique enterprise concerns apply. Maui left-shifts these concerns in the direction of the developer and the DevOps team. Applications developed on the Maui platform will integrate seamlessly with surrounding products in the IBM portfolio through the adoption of common APIs and protocols, like MCP, A2A, OpenAPI and Open Telemetry. MAUI enables organizations to enforce technical, behavioral, and business guardrails for AI agents defined by subject matter experts in both technical and business/use case specific roles. Authentication and authorization policies can be managed by developers as part of their DevOps process and pipelines, and deployed into a zero-trust environment that ensures secure communication across clouds. It provides a capabilities for application developers to configure security controls and policies, access approved agents and guardrails, and subject-matter experts to define evaluation metrics and business KPIs. The platform embeds continuous evaluation and monitoring of single agents and multi-agent systems, tracking accuracy, drift, cost, and performance against defined thresholds. MAUI also supports AI optimization through automated testing of models, prompts, and tools, helping teams improve outcomes while controlling costs. With built-in observability, traceability, and explainability, MAUI reduces operational risk and maintenance overhead while integrating business value directly into the AI software lifecycle. By simplifying governance without limiting developer flexibility, MAUI helps enterprises scale trustworthy AI systems with confidence across complex, multi-cloud environments.",
+    "sourceSheet": "Maui",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Maximo AI Assistant",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Maximo / Asset Management",
+    "date": "TBD",
+    "description": "IBM Maximo’s AI assistant helps maintenance teams interact with data in natural language and turn it into actionable insights on demand.",
+    "sourceSheet": "Maximo AI Assistant",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Maximo AIP",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Maximo / Asset Management",
+    "date": "TBD",
+    "description": "IBM Maximo Asset Investment Planning helps plan smarter asset investments to align budgets, reduce lifecycle costs, and achieve strategic objectives. Focused on optimizing the refurbishment and replacement plans for assets.",
+    "sourceSheet": "Maximo AIP",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Maximo Condition Insights",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Maximo / Asset Management",
+    "date": "TBD",
+    "description": "The new MAS feature provides a seamless, end-to-end Condition-Based Maintenance (CBM) solution that leverages GenAI and foundational time-series models to deliver proactive maintenance insights at scale. It automatically analyzes asset condition data, historical work orders, and FMEA libraries to detect potential failures, recommend corrective actions, and streamline maintenance workflows, including automated work order creation. This enables organizations to reduce downtime, optimize maintenance costs, and extend asset life while minimizing manual effort",
+    "sourceSheet": "Maximo Condition Insights",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Network Intelligence",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "IBM Network Intelligence aims to deliver intelligent automation and insight across the network lifecycle—Day 0 (Play & Design), Day 1 (Build & Deployment), and Day 2 (Operate & Assure). On Day 0, AI accelerates strategic planning, design, and modernization efforts by leveraging historical analytics, best-practice inference, and intent-based service design. Intent-based design with natural language inputs and graph-based models are designed to automate network architecture generation, reducing planning time. Capabilities include vendor swap simulation, coverage and capacity planning, and self-configuration/self-protection. These innovations enable faster go-to-market strategies, more efficient CapEx allocation, and reduced design complexity. Day 1 capabilities include network feasibility checks, resource reservation, fallout management, and predictive traffic modeling via digital twins. Day 2 operations are powered by semantic-aware deep learning and agentic AI, enabling incident reasoning, self-healing, and autonomic closed loops for continuous optimization. IBM’s differentiators—domain-specific foundation models, network-aware knowledge graphs, and LLM-powered workflows—enable proactive, adaptive service assurance. This can reduce manual workloads considerably, extend MTBI, minimize downtime, and ensure networks are continuously optimized for performance and efficiency.",
+    "sourceSheet": "Network Intelligence",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "IBM Sterling OMS Agentic Toolkit Add-On",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "This is an add-on solution for IBM OMS. It automates tasks like order tracking, inventory management, supplier communication, and return processing. By doing so, it enables strategic planning, reduces errors and ensures thorough documentation, enhancing overall efficiency and effectiveness in B2B and B2C environments",
+    "sourceSheet": "OMS Agentic AI Toolkit",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "OpenRAG on watsonx.data",
+    "launchType": "TBD",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "OpenRAG is an open, agentic retrieval framework designed to help organizations unlock enterprise knowledge for AI. It brings together best-of-breed open-source technologies into a composable foundation that enables AI to work intelligently across real organizational data—without forcing architectural change or vendor lock-in. Traditional RAG approaches rely on rigid, one-shot retrieval pipelines that struggle with complex questions, fragmented data, and enterprise controls. OpenRAG takes a different approach. It introduces agentic intelligence, allowing AI to understand intent, adapt retrieval strategies, and reason across multiple sources and steps—producing more reliable, grounded outcomes for real business workflows. OpenRAG is open and composable by design. Organizations can mix and match retrieval, ranking, and reasoning components, evolve their approach over time, and integrate with existing systems rather than rebuilding from scratch. This flexibility makes it easy to get started while preserving long-term architectural choice. When delivered on watsonx.data, OpenRAG becomes an out-of-the-box solution that accelerates adoption and shortens time to value. Teams can move from zero to a working agentic RAG solution in minutes, not months, while inheriting the governance, security, and operational controls required to scale confidently. watsonx.data provides the enterprise foundation that allows agentic AI to move beyond pilots and support real production use. Together, OpenRAG and watsonx.data enable AI to do more than retrieve information. They allow AI to reason over enterprise knowledge and deliver trusted, actionable outcomes—quickly, flexibly, and at scale.",
+    "sourceSheet": "OpenRAG on watsonx.data",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "OpenSearch on watsonx.data",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Automation / Integration",
+    "date": "TBD",
+    "description": "OpenSearch on watsonx.data delivers open, scalable, and AI-ready search capabilities that enable enterprises to power intelligent, data-driven applications with confidence. Built on the open-source OpenSearch project and deeply integrated with watsonx.data, it provides a flexible and cost-effective alternative to proprietary or vector-only search solutions—without sacrificing performance, relevance, or enterprise requirements. At its core, OpenSearch on watsonx.data enables true hybrid search, combining traditional keyword search, semantic and vector search, and domain-specific context into a single, unified retrieval experience. This hybrid approach ensures applications can retrieve information based not only on exact terms, but also on meaning, intent, and business context—dramatically improving relevance and discovery across structured and unstructured enterprise data. Designed for modern AI workloads, OpenSearch on watsonx.data acts as a high-quality retrieval layer for AI applications, agents, and retrieval-augmented generation (RAG) use cases. By grounding AI systems in governed, AI-ready enterprise data, it helps deliver more accurate, explainable, and trustworthy AI outcomes. Native support for vector and hybrid retrieval allows teams to build and scale AI-powered search and analytics without custom integrations or proprietary extensions. As part of watsonx.data, OpenSearch benefits from an open, engine-flexible architecture that avoids vendor lock-in while supporting enterprise-grade scalability, governance, and operational reliability. Organizations can seamlessly integrate search into their data and AI pipelines, scale as data volumes grow, and maintain flexibility as technologies evolve—unlocking faster insights and smarter applications from their AI-ready data.",
+    "sourceSheet": "OpenSearch on watsonx.data",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Red Hat Lightspeed",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "Unspecified / inferred",
+    "date": "TBD",
+    "description": "Red Hat Lightspeed brings AI to IT service management with Red Hat Enterprise Linux, Openshift and Ansible. Red Hat Lightspeed supercharges Red Hat subscriptions with proactive, AI-powered management and advanced security capabilities woven into your Red Hat experience. Gain visibility into business, operations, and security risks to proactively identify and mitigate issues across your infrastructure – before they impact your bottom line. You improve infrastructure resilience and drive operational excellence by working faster and smarter with Red Hat Lightspeed.",
+    "sourceSheet": "Red Hat Lightspeed",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "watsonx Assistant for Z - Agentic AI for Z",
+    "launchType": "TBD",
+    "tier": "Unknown",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "TBD",
+    "portfolio": "watsonx / AI",
+    "date": "TBD",
+    "description": "New Agentic AI capabilities and pre-built IBM Z agents for different domains including middleware management, IT Ops, Productivity, Support and Performance, helps clients enhance their mainframe experience, automate complex processes with minimal human intervention and drive more productivity.",
+    "sourceSheet": "WA4Z Agentic AI for Z",
+    "sourceTimingText": "",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "watsonx.data integration MCP Server",
+    "launchType": "GA",
+    "tier": "Unknown",
+    "announcementDate": "2026-03-31",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q1 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-03-31",
+    "description": "The watsonx.data integration MCP Server acts as a strategic bridge between enterprise data assets and the established LLM infrastructure of an organization. By utilizing the Model Context Protocol, this feature enables any approved model to interact with watsonx.data integration as a functional tool. This approach eliminates proprietary ecosystem constraints and provides secure, standardized access to metadata and pipeline assets through a unified framework. The watsonx.data integration MCP server enables natural language pipeline generation and conversational editing, it reduces the need for manual configuration and deep documentation searches. This context-aware bridge allows users to inspect complex logic, troubleshoot failures through automated log analysis, and manage administrative tasks like project promotion via simple commands. Ultimately, it accelerates the data engineering lifecycle by providing a unified, open framework for secure LLM and Agent interactions.",
+    "sourceSheet": "watsonx.data integration MCP",
+    "sourceTimingText": "March 31st for Preview release. 2Q for official GA",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Project Calistoga (working name, official name in progress)",
+    "launchType": "Public Preview",
+    "tier": "Tier 1",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Project Calistoga is a multi-year modernization of HashiCorp Secure to help enterprises run consistent, governed security workflows across hybrid environments, especially as non-human identities (services, agents, automation) multiply. Calistoga establishes a shared set of platform services and design standards that product teams can reuse to deliver consistent operator and developer experiences across the Secure portfolio, reducing duplication and accelerating delivery. In parallel, Calistoga advances Vault’s evolution to address long-standing customer challenges, unlock higher-value workflows that have been difficult to deliver under the current architecture, and provide a practical path for customers to adopt new capabilities over time. Calistoga also enables cross-cluster and cross-product governance and visibility, so policies, identity signals, audit data, and cryptographic controls can be applied consistently across environments. This aligns with IBM’s Quantum Safe direction by supporting adoption of quantum-safe approaches and crypto-agile practices as part of IBM’s broader Cryptography-as-a-Service strategy while keeping day-to-day operations simple for customers. Net: Calistoga reduces the “integration tax,” strengthens governance for the agentic era, and compounds value as more domains align to a consistent Secure foundation.",
+    "sourceSheet": "Project Calistoga",
+    "sourceTimingText": "Think 2026 (vision) + TechXchange 2026 (private or public preview)",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Vault Enterprise 2.0",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "TBD",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q2 2026",
+    "portfolio": "HashiCorp",
+    "date": "TBD",
+    "description": "Vault Enterprise is a comprehensive secrets and identity security platform designed to protect sensitive data across hybrid, multi-cloud, and increasingly AI-driven environments. With a growing emphasis on non-human identities (NHIs), including workloads, services, and AI agents, Vault enables organizations to securely authenticate, authorize, and deliver secrets at scale while eliminating reliance on long-lived static credentials. With Vault 2.0, HashiCorp expands these capabilities to better secure AI-driven operations. The introduction of the Vault Radar MCP Server brings natural-language, AI-driven analysis to leaked secrets and risk events, helping teams quickly understand exposure, prioritize remediation, and focus on the issues that matter most. This is critical as AI systems and NHIs dramatically increase the volume and complexity of secrets risk. Vault Enterprise solves the growing challenge of securing and managing secrets and identities across dynamic, hybrid, and AI-driven environments. As non-human identities (NHIs),such as applications, services, and AI agents, rapidly outnumber humans, organizations struggle with credential sprawl, leaked secrets, and lack of visibility into risk. Vault addresses these issues by centralizing secrets management, eliminating long-lived static credentials, and enforcing identity-based access with short-lived, dynamic secrets. Additionally, Vault enables consistent security across legacy and modern platforms, and replaces static cloud credentials with ephemeral identity tokens for AWS, Azure, and Google Cloud. The result is reduced risk, improved operational efficiency, and a scalable foundation for governing secrets and identities in increasingly automated, AI-powered environments. On the governance side, Vault simplifies and automates security operations with local account password rotation and automated secrets rotation, reducing manual overhead and minimizing the risk of credential sprawl. Advanced secret sync further modernizes cloud security by enabling Vault to centrally sync secrets in native cloud secret managers by exchanging short-lived identity tokens with AWS, Azure, and Google Cloud, replacing static cloud credentials with dynamic, ephemeral access. Together, these innovations position Vault Enterprise as a foundational platform for securing the full lifecycle of secrets and identities in an AI-first, NHI-dominated world.",
+    "sourceSheet": "Vault Enterprise 2.0",
+    "sourceTimingText": "Think 2026 GA",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "HCP Terraform No Code Search",
+    "launchType": "Announcement",
+    "tier": "Unknown",
+    "announcementDate": "2026-07-15",
+    "nfiOrNpi": "NFI",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "HashiCorp",
+    "date": "2026-07-15",
+    "description": "Find and import unmanaged cloud resources without writing a single line of HCL; all from within HCP Terraform.",
+    "sourceSheet": "HCP Terraform No Code Search",
+    "sourceTimingText": "Public Beta, July 15",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear negative",
+      "tierReason": "not assigned in sheet",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "Real-Time Hybrid Data Activation (Combined Flink \"Project JetStream\" + Confluent Tableflow integration with watsonx.data launch)",
+    "launchType": "Preview",
+    "tier": "Tier 1",
+    "announcementDate": "2026-10-20",
+    "nfiOrNpi": "NPI",
+    "targetQuarter": "Q4 2026",
+    "portfolio": "Automation / Integration",
+    "date": "2026-10-20",
+    "description": "IBM is launching real-time hybrid data activation combining Project JetStream for Apache Flink support with Confluent Tableflow integration into watsonx.data. This is a strategic launch that marks a major integration milestone across Confluent and watsonx.data. Together, JetStream and Confluent TableFlow connect data in motion with governed lakehouse consumption — helping clients build real-time pipelines and operationalize real-time streaming data, and turn it into reusable data products for analytics and AI. JetStream gives teams a visual, governed way to design, run, monitor, and operationalize Flink-based streaming pipelines through the familiar watsonx.data integration canvas. The upshot is that now Flink's leading real-time processing become accessible beyond a small pool of specialists while keeping enterprise data engineering discipline: connection management, reusable pipeline patterns, job lifecycle management, observability, error handling, and governance through a central control plane. With support for Confluent Flink as a runtime, JetStream also creates a clear path to drive Confluent consumption through new real-time integration workloads. Confluent Tableflow integration completes the story by making real-time Confluent data available in watsonx.data through Iceberg-based metadata integration and a UI-led onboarding path. Instead of relying on manual catalog setup, credential configuration, duplicate ETL, or separate lakehouse materialization jobs, teams can expose streaming datasets to watsonx.data faster and with less operational friction. This serves as a lever to drive new watsonx.data lakehouse workloads by turning streaming data from Confluent into governed, reusable data products that persist beyond the moment of generation. With this launch, IBM helps clients turn real-time data into trusted, reusable data products faster.",
+    "sourceSheet": "Real-Time Hybrid Data",
+    "sourceTimingText": "Target announcement: IBM TechXchange, October 2026. Target availability at announcement: TBD by product team; recommended framing is preview / limited availability for JetStream with design partners and a UI-led Tableflow integration experience for selected customers, pending final product readiness.",
+    "extractionNotes": {
+      "nfiNpiReason": "3/3 NPI criteria appear positive",
+      "tierReason": "sheet launch announcement tier",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  },
+  {
+    "productName": "ContextHub on watsonx.data",
+    "launchType": "GA",
+    "tier": "Tier 2",
+    "announcementDate": "2026-07-20",
+    "nfiOrNpi": "Unknown",
+    "targetQuarter": "Q3 2026",
+    "portfolio": "watsonx / AI",
+    "date": "2026-07-20",
+    "description": "IBM Context Hub is a capability of the IBM watsonx.data Context Layer, enabling enterprises to transform distributed data into trusted context for AI. Rather than requiring organizations to centralize or duplicate data, Context Hub securely connects structured and unstructured information across IBM watsonx.data, OpenSearch/OpenRAG, Databricks, Snowflake, and other enterprise platforms through zero-copy access, allowing data to remain governed within its native environment. Context Hub securely discovers and connects enterprise data sources while automatically building a metadata-centric knowledge graph. Data practitioners enrich this graph with business domains, semantic relationships, governance policies, lineage, and organizational knowledge to create a business-aware representation of enterprise data. Trusted context is optimized into curated, reusable data products that deliver production-scale performance, governance, and reliability for AI applications. Leveraging the intelligence of the watsonx.data foundation, including data lineage, governance, observability, and performance optimization, Context Hub enables AI agents to intelligently identify the right data, understand its business meaning, and retrieve trusted context with governance-aware controls. This metadata-driven approach improves retrieval accuracy, reduces hallucinations, lowers operational costs, and increases confidence in AI-generated outcomes. As organizations scale generative AI and agentic applications, Context Hub becomes the trusted context layer that enables AI systems to reason over enterprise knowledge, not just data, accelerating AI adoption while preserving existing investments in hybrid and multi-cloud data architectures.",
+    "sourceSheet": "ContextHub",
+    "sourceTimingText": "Tech preview: July 2026; GA: 2H 2026",
+    "extractionNotes": {
+      "nfiNpiReason": "no clear NFI/NPI signal",
+      "tierReason": "Overview 2026 Announcements scorecard fuzzy match",
+      "portfolioNote": "portfolio inferred from product/sheet/description because no explicit portfolio field was found"
+    }
+  }
+]

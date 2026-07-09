@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-gray-900 antialiased;
+    font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  }
+  * {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl shadow-sm;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg border transition-all duration-150 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 text-white border-blue-600 hover:bg-blue-700 shadow-sm;
+  }
+
+  .btn-ghost {
+    @apply bg-white text-gray-600 border-gray-200 hover:bg-gray-50 hover:border-gray-300;
+  }
+
+  .btn-danger-ghost {
+    @apply bg-white text-red-600 border-red-200 hover:bg-red-50;
+  }
+
+  .filter-pill {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border;
+  }
+
+  .section-heading {
+    @apply text-xs font-bold uppercase tracking-widest text-gray-400 mb-3;
+  }
+}
