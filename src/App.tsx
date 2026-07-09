@@ -20,8 +20,8 @@ export default function App() {
   const [filters, setFilters] = useState<FilterState>(EMPTY_FILTERS);
   const [selectedRecord, setSelectedRecord] = useState<LaunchRecord | null>(null);
 
-  const filtered  = useMemo(() => applyFilters(ALL_RECORDS, filters), [filters]);
-  const kpis      = useMemo(() => computeKpis(filtered), [filtered]);
+  const filtered    = useMemo(() => applyFilters(ALL_RECORDS, filters), [filters]);
+  const kpis        = useMemo(() => computeKpis(filtered), [filtered]);
   const dataQuality = useMemo(() => computeDataQuality(ALL_RECORDS), []);
 
   const portfolios  = useMemo(() => uniqueValues(ALL_RECORDS, 'portfolio'), []);
@@ -33,53 +33,77 @@ export default function App() {
   const isFiltered = Object.values(filters).some(Boolean);
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen" style={{ backgroundColor: '#f4f4f4', fontFamily: "'IBM Plex Sans', Arial, sans-serif" }}>
 
-      {/* ── STICKY HEADER ─────────────────────────────────────────────────── */}
-      <header className="sticky top-0 z-30 bg-white border-b border-gray-200 shadow-sm">
-        <div className="max-w-screen-xl mx-auto px-6 py-4">
-          <div className="flex items-center justify-between gap-6 flex-wrap">
+      {/* ── IBM Global header bar (top accent line) ─────────────────────── */}
+      <div style={{ height: '4px', backgroundColor: '#0f62fe', width: '100%' }} />
 
-            {/* Left — brand + title */}
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2">
-                <div className="bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded tracking-widest leading-none">
-                  IBM
-                </div>
-                <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Bob</span>
-              </div>
-              <div className="w-px h-6 bg-gray-200" />
-              <div>
-                <h1 className="text-lg font-bold text-gray-900 leading-tight">
-                  Launch Intelligence Dashboard
-                </h1>
-                <p className="text-xs text-gray-400 mt-0.5 hidden sm:block">
-                  Quarter · Tier · Portfolio · NFI/NPI
-                </p>
-              </div>
+      {/* ── IBM UI Shell header ──────────────────────────────────────────── */}
+      <header className="sticky top-0 z-30" style={{ backgroundColor: '#161616', borderBottom: '1px solid #393939' }}>
+        <div className="max-w-screen-xl mx-auto px-6" style={{ height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+
+          {/* Left — IBM logo + product name */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+            {/* IBM 8-bar logo approximation */}
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', flexShrink: 0 }}>
+              {[0,1,2,3,4,5,6,7].map(i => (
+                <div key={i} style={{
+                  height: '2px',
+                  width: i === 2 || i === 5 ? '20px' : '24px',
+                  backgroundColor: '#0f62fe',
+                  marginLeft: i === 2 || i === 5 ? '4px' : '0',
+                }} />
+              ))}
             </div>
+            <div style={{ width: '1px', height: '20px', backgroundColor: '#525252' }} />
+            <span style={{ color: '#ffffff', fontSize: '14px', fontWeight: 400, letterSpacing: '0.01em' }}>
+              Launch Intelligence Dashboard
+            </span>
+          </div>
 
-            {/* Right — meta */}
-            <div className="flex items-center gap-3 flex-wrap">
-              {isFiltered && (
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold border border-blue-200">
-                  ⚡ Filtered — {filtered.length} of {ALL_RECORDS.length}
-                </span>
-              )}
-              <div className="text-right">
-                <p className="text-xs font-semibold text-gray-700">{ALL_RECORDS.length} launches</p>
-                <p className="text-xs text-gray-400">Launch &amp; Land 1-Pager.xlsx</p>
-              </div>
-            </div>
-
+          {/* Right — status pill */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            {isFiltered && (
+              <span style={{
+                backgroundColor: '#0f62fe',
+                color: '#ffffff',
+                fontSize: '11px',
+                fontWeight: 500,
+                padding: '2px 10px',
+                borderRadius: '12px',
+              }}>
+                {filtered.length} of {ALL_RECORDS.length} filtered
+              </span>
+            )}
+            <span style={{ color: '#8d8d8d', fontSize: '12px' }}>
+              {ALL_RECORDS.length} launches
+            </span>
           </div>
         </div>
       </header>
 
-      <main className="max-w-screen-xl mx-auto px-6 py-6 flex flex-col gap-6">
+      {/* ── Page title band ──────────────────────────────────────────────── */}
+      <div style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #e0e0e0', padding: '24px 0' }}>
+        <div className="max-w-screen-xl mx-auto px-6">
+          <p style={{ fontSize: '11px', color: '#8d8d8d', textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '4px' }}>
+            IBM Software · PMM Operations
+          </p>
+          <h1 style={{ fontSize: '28px', fontWeight: 300, color: '#161616', letterSpacing: '-0.01em', lineHeight: 1.2 }}>
+            Launch Intelligence Dashboard
+          </h1>
+          <p style={{ fontSize: '14px', color: '#525252', marginTop: '6px' }}>
+            A Bob-generated view of upcoming launches by quarter, tier, portfolio, and NFI/NPI classification.
+          </p>
+          <p style={{ fontSize: '12px', color: '#8d8d8d', marginTop: '4px' }}>
+            Source: <span style={{ color: '#525252' }}>Launch &amp; Land — Announcement Exec 1-Pager.xlsx</span>
+          </p>
+        </div>
+      </div>
+
+      <main className="max-w-screen-xl mx-auto px-6 py-6" style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
 
         {/* ── KPI CARDS ───────────────────────────────────────────────────── */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-px" style={{ backgroundColor: '#e0e0e0' }}>
           <SummaryCard
             label="Total Launches"
             value={kpis.total}
@@ -112,16 +136,14 @@ export default function App() {
 
         {/* ── LAUNCH TABLE ────────────────────────────────────────────────── */}
         <section>
-          <div className="flex items-center justify-between mb-3">
-            <p className="section-heading !mb-0">
-              Launch Records
-              {isFiltered && (
-                <span className="ml-2 text-blue-500 normal-case tracking-normal font-semibold">
-                  ({filtered.length})
-                </span>
-              )}
-            </p>
-          </div>
+          <p className="section-heading" style={{ marginBottom: '12px' }}>
+            Launch Records
+            {isFiltered && (
+              <span style={{ color: '#0f62fe', marginLeft: '8px', textTransform: 'none', letterSpacing: 'normal', fontWeight: 600 }}>
+                ({filtered.length})
+              </span>
+            )}
+          </p>
           <LaunchTable records={filtered} onSelect={setSelectedRecord} />
         </section>
 
@@ -132,9 +154,9 @@ export default function App() {
         </section>
 
         {/* ── FOOTER ──────────────────────────────────────────────────────── */}
-        <footer className="border-t border-gray-200 pt-5 pb-8 text-center">
-          <p className="text-xs text-gray-400">
-            Generated by <span className="font-semibold text-gray-500">IBM Bob</span>
+        <footer style={{ borderTop: '1px solid #e0e0e0', paddingTop: '20px', paddingBottom: '32px', textAlign: 'center' }}>
+          <p style={{ fontSize: '12px', color: '#8d8d8d' }}>
+            Generated by <span style={{ color: '#525252', fontWeight: 500 }}>IBM Bob</span>
             {' '}· Watsonx Challenge · Launch Intelligence Dashboard
           </p>
         </footer>

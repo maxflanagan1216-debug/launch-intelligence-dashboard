@@ -8,12 +8,7 @@ interface LaunchTableProps {
 }
 
 type ColKey = keyof LaunchRecord;
-
-interface Column {
-  key: ColKey;
-  label: string;
-  width?: string;
-}
+interface Column { key: ColKey; label: string; width?: string }
 
 const COLUMNS: Column[] = [
   { key: 'productName',      label: 'Product Name',  width: 'min-w-[200px]' },
@@ -25,25 +20,25 @@ const COLUMNS: Column[] = [
   { key: 'announcementDate', label: 'Ann. Date',      width: 'w-24' },
 ];
 
-function tbdClass(value: string) {
-  const v = value?.trim().toLowerCase();
-  if (v === 'unknown' || v === 'tbd' || v === '') return 'text-amber-500 italic';
-  return 'text-gray-700';
-}
-
-function nfiNpiBadge(value: string) {
+// IBM Carbon status colour tokens
+function nfiNpiBadge(value: string): React.CSSProperties {
   const v = value?.toUpperCase();
-  if (v === 'NPI') return 'bg-purple-100 text-purple-700 border-purple-200';
-  if (v === 'NFI') return 'bg-blue-100 text-blue-700 border-blue-200';
-  return 'bg-amber-50 text-amber-600 border-amber-200';
+  if (v === 'NPI') return { backgroundColor: '#f6f2ff', color: '#6929c4', border: '1px solid #d4bbff' };
+  if (v === 'NFI') return { backgroundColor: '#edf5ff', color: '#0043ce', border: '1px solid #d0e2ff' };
+  return { backgroundColor: '#fdf6dd', color: '#a56500', border: '1px solid #f1c21b' };
 }
 
-function tierBadge(value: string) {
+function tierStyle(value: string): React.CSSProperties {
   const v = value?.toLowerCase();
-  if (v === 'tier 1') return 'bg-gray-900 text-white';
-  if (v === 'tier 2') return 'bg-gray-500 text-white';
-  if (v === 'tier 3') return 'bg-gray-100 text-gray-600 border border-gray-200';
-  return 'bg-amber-50 text-amber-600';
+  if (v === 'tier 1') return { backgroundColor: '#161616', color: '#ffffff' };
+  if (v === 'tier 2') return { backgroundColor: '#525252', color: '#ffffff' };
+  if (v === 'tier 3') return { backgroundColor: '#e0e0e0', color: '#161616' };
+  return { backgroundColor: '#fdf6dd', color: '#a56500' };
+}
+
+function tbdColor(value: string): string {
+  const v = value?.trim().toLowerCase();
+  return v === 'unknown' || v === 'tbd' || v === '' ? '#a56500' : '#161616';
 }
 
 export default function LaunchTable({ records, onSelect }: LaunchTableProps) {
@@ -51,47 +46,54 @@ export default function LaunchTable({ records, onSelect }: LaunchTableProps) {
   const [sortDir, setSortDir] = useState<SortDir>('asc');
 
   function handleSort(key: ColKey) {
-    if (sortKey === key) {
-      setSortDir((d) => (d === 'asc' ? 'desc' : 'asc'));
-    } else {
-      setSortKey(key);
-      setSortDir('asc');
-    }
+    setSortKey(key);
+    setSortDir(sortKey === key ? (sortDir === 'asc' ? 'desc' : 'asc') : 'asc');
   }
 
   const sorted = sortRecords(records, sortKey, sortDir);
 
   return (
-    <div className="card overflow-hidden">
-      <div className="overflow-x-auto">
-        <table className="w-full">
+    <div style={{ border: '1px solid #e0e0e0', backgroundColor: '#ffffff' }}>
+      <div style={{ overflowX: 'auto' }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '14px' }}>
           <thead>
-            <tr className="border-b border-gray-200 bg-gray-50/80">
+            <tr style={{ backgroundColor: '#f4f4f4', borderBottom: '1px solid #e0e0e0' }}>
               {COLUMNS.map((col) => (
                 <th
                   key={col.key}
                   onClick={() => handleSort(col.key)}
-                  className={`px-4 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wide cursor-pointer select-none whitespace-nowrap transition-colors hover:text-gray-800 hover:bg-gray-100 ${col.width ?? ''}`}
+                  className={col.width}
+                  style={{
+                    padding: '12px 16px',
+                    textAlign: 'left',
+                    fontSize: '11px',
+                    fontWeight: 600,
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: sortKey === col.key ? '#0f62fe' : '#525252',
+                    cursor: 'pointer',
+                    userSelect: 'none',
+                    whiteSpace: 'nowrap',
+                    borderRight: '1px solid #e0e0e0',
+                  }}
                 >
-                  <span className="flex items-center gap-1">
-                    {col.label}
-                    <span className={`transition-opacity ${sortKey === col.key ? 'opacity-100 text-blue-500' : 'opacity-0'}`}>
-                      {sortDir === 'asc' ? '↑' : '↓'}
-                    </span>
+                  {col.label}{' '}
+                  <span style={{ opacity: sortKey === col.key ? 1 : 0, color: '#0f62fe' }}>
+                    {sortDir === 'asc' ? '↑' : '↓'}
                   </span>
                 </th>
               ))}
-              <th className="px-4 py-3 w-8" />
+              <th style={{ padding: '12px 16px', width: '32px' }} />
             </tr>
           </thead>
           <tbody>
             {sorted.length === 0 && (
               <tr>
-                <td colSpan={COLUMNS.length + 1} className="text-center py-16 text-gray-400 text-sm">
-                  <div className="flex flex-col items-center gap-2">
-                    <span className="text-2xl">🔍</span>
+                <td colSpan={COLUMNS.length + 1} style={{ textAlign: 'center', padding: '48px 16px', color: '#8d8d8d', fontSize: '14px' }}>
+                  <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px' }}>
+                    <span style={{ fontSize: '24px' }}>○</span>
                     <span>No launches match the current filters.</span>
-                    <span className="text-xs text-gray-300">Try removing a filter to broaden the results.</span>
+                    <span style={{ fontSize: '12px', color: '#c6c6c6' }}>Try removing a filter to broaden results.</span>
                   </div>
                 </td>
               </tr>
@@ -100,54 +102,47 @@ export default function LaunchTable({ records, onSelect }: LaunchTableProps) {
               <tr
                 key={i}
                 onClick={() => onSelect(record)}
-                className={`border-b border-gray-100 last:border-0 cursor-pointer group transition-colors duration-100 hover:bg-blue-50/60 ${
-                  i % 2 === 0 ? 'bg-white' : 'bg-gray-50/40'
-                }`}
+                style={{
+                  borderBottom: '1px solid #e0e0e0',
+                  cursor: 'pointer',
+                  backgroundColor: i % 2 === 0 ? '#ffffff' : '#f4f4f4',
+                  transition: 'background-color 0.1s',
+                }}
+                onMouseEnter={e => (e.currentTarget.style.backgroundColor = '#edf5ff')}
+                onMouseLeave={e => (e.currentTarget.style.backgroundColor = i % 2 === 0 ? '#ffffff' : '#f4f4f4')}
               >
                 {COLUMNS.map((col) => {
                   const raw = String((record as unknown as Record<string, unknown>)[col.key] ?? '');
 
-                  if (col.key === 'nfiOrNpi') {
-                    return (
-                      <td key={col.key} className="px-4 py-3">
-                        <span className={`inline-block px-2 py-0.5 rounded-full text-xs font-bold border ${nfiNpiBadge(raw)}`}>
-                          {raw || 'Unknown'}
-                        </span>
-                      </td>
-                    );
-                  }
+                  if (col.key === 'nfiOrNpi') return (
+                    <td key={col.key} style={{ padding: '12px 16px', borderRight: '1px solid #e0e0e0' }}>
+                      <span style={{ ...nfiNpiBadge(raw), fontSize: '11px', fontWeight: 600, padding: '2px 8px', display: 'inline-block' }}>
+                        {raw || 'Unknown'}
+                      </span>
+                    </td>
+                  );
 
-                  if (col.key === 'tier') {
-                    return (
-                      <td key={col.key} className="px-4 py-3">
-                        <span className={`inline-block px-2 py-0.5 rounded text-xs font-bold ${tierBadge(raw)}`}>
-                          {raw || 'Unknown'}
-                        </span>
-                      </td>
-                    );
-                  }
+                  if (col.key === 'tier') return (
+                    <td key={col.key} style={{ padding: '12px 16px', borderRight: '1px solid #e0e0e0' }}>
+                      <span style={{ ...tierStyle(raw), fontSize: '11px', fontWeight: 600, padding: '2px 8px', display: 'inline-block' }}>
+                        {raw || 'Unknown'}
+                      </span>
+                    </td>
+                  );
 
-                  if (col.key === 'productName') {
-                    return (
-                      <td key={col.key} className="px-4 py-3">
-                        <span className="font-semibold text-gray-900 text-sm leading-snug group-hover:text-blue-700 transition-colors">
-                          {raw}
-                        </span>
-                      </td>
-                    );
-                  }
+                  if (col.key === 'productName') return (
+                    <td key={col.key} style={{ padding: '12px 16px', borderRight: '1px solid #e0e0e0' }}>
+                      <span style={{ fontWeight: 500, color: '#161616', fontSize: '14px' }}>{raw}</span>
+                    </td>
+                  );
 
                   return (
-                    <td key={col.key} className={`px-4 py-3 text-sm whitespace-nowrap ${tbdClass(raw)}`}>
-                      {raw || <span className="text-gray-300">—</span>}
+                    <td key={col.key} style={{ padding: '12px 16px', whiteSpace: 'nowrap', color: tbdColor(raw), fontSize: '14px', fontStyle: tbdColor(raw) !== '#161616' ? 'italic' : 'normal', borderRight: '1px solid #e0e0e0' }}>
+                      {raw || <span style={{ color: '#c6c6c6' }}>—</span>}
                     </td>
                   );
                 })}
-
-                {/* Row arrow */}
-                <td className="px-4 py-3 text-right">
-                  <span className="text-gray-200 group-hover:text-blue-400 transition-colors text-base">→</span>
-                </td>
+                <td style={{ padding: '12px 16px', textAlign: 'right', color: '#c6c6c6', fontSize: '14px' }}>→</td>
               </tr>
             ))}
           </tbody>
@@ -155,12 +150,11 @@ export default function LaunchTable({ records, onSelect }: LaunchTableProps) {
       </div>
 
       {/* Footer */}
-      <div className="px-4 py-3 bg-gray-50/80 border-t border-gray-100 flex items-center justify-between">
-        <span className="text-xs text-gray-500">
-          <span className="font-semibold text-gray-700">{records.length}</span>
-          {' '}launch{records.length !== 1 ? 'es' : ''} shown
+      <div style={{ padding: '10px 16px', backgroundColor: '#f4f4f4', borderTop: '1px solid #e0e0e0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <span style={{ fontSize: '12px', color: '#525252' }}>
+          <strong style={{ color: '#161616' }}>{records.length}</strong> launch{records.length !== 1 ? 'es' : ''} shown
         </span>
-        <span className="text-xs text-gray-400">Click any row for full details</span>
+        <span style={{ fontSize: '12px', color: '#8d8d8d' }}>Click any row for full details</span>
       </div>
     </div>
   );

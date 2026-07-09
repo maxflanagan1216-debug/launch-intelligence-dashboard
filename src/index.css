@@ -1,43 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   body {
-    @apply bg-slate-50 text-gray-900 antialiased;
-    font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
-  }
-  * {
-    @apply scroll-smooth;
+    background-color: #f4f4f4;
+    color: #161616;
+    font-family: 'IBM Plex Sans', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: 14px;
+    line-height: 1.5;
   }
 }
 
 @layer components {
+  /* ── Carbon "tile" — flat, square, no shadow ── */
   .card {
-    @apply bg-white border border-gray-200 rounded-xl shadow-sm;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 0;
   }
 
+  /* ── IBM primary button ── */
   .btn {
-    @apply inline-flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium rounded-lg border transition-all duration-150 cursor-pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 15px;
+    font-family: 'IBM Plex Sans', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background-color 0.11s, border-color 0.11s;
+    border-radius: 0;
+    line-height: 1;
+    white-space: nowrap;
   }
 
   .btn-primary {
-    @apply bg-blue-600 text-white border-blue-600 hover:bg-blue-700 shadow-sm;
+    background-color: #0f62fe;
+    color: #ffffff;
+    border-color: #0f62fe;
+  }
+  .btn-primary:hover {
+    background-color: #0043ce;
+    border-color: #0043ce;
   }
 
   .btn-ghost {
-    @apply bg-white text-gray-600 border-gray-200 hover:bg-gray-50 hover:border-gray-300;
+    background-color: transparent;
+    color: #0f62fe;
+    border-color: #0f62fe;
+  }
+  .btn-ghost:hover {
+    background-color: #d0e2ff;
   }
 
   .btn-danger-ghost {
-    @apply bg-white text-red-600 border-red-200 hover:bg-red-50;
+    background-color: transparent;
+    color: #da1e28;
+    border-color: #da1e28;
+  }
+  .btn-danger-ghost:hover {
+    background-color: #fff1f1;
   }
 
+  /* ── Filter pill (Carbon tag) ── */
   .filter-pill {
-    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 400;
+    border: 1px solid #0f62fe;
+    background-color: #d0e2ff;
+    color: #0043ce;
+    border-radius: 100px; /* Carbon uses pill shape for tags */
   }
 
+  /* ── Section label ── */
   .section-heading {
-    @apply text-xs font-bold uppercase tracking-widest text-gray-400 mb-3;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #8d8d8d;
+    margin-bottom: 12px;
+    display: block;
   }
 }

@@ -8,68 +8,74 @@ interface LaunchDetailModalProps {
 function Field({ label, value }: { label: string; value: string | undefined }) {
   const isEmpty = !value || value.trim() === '' || value.toLowerCase() === 'tbd' || value.toLowerCase() === 'unknown';
   return (
-    <div className="flex flex-col gap-0.5">
-      <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">{label}</span>
-      <span className={isEmpty ? 'text-amber-600 italic text-sm' : 'text-gray-900 text-sm'}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+      <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>{label}</span>
+      <span style={{ fontSize: '14px', color: isEmpty ? '#a56500' : '#161616', fontStyle: isEmpty ? 'italic' : 'normal' }}>
         {value || 'Not provided'}
       </span>
     </div>
   );
 }
 
-function nfiNpiBadge(value: string) {
+function nfiNpiBadge(value: string): React.CSSProperties {
   const v = (value ?? '').toUpperCase();
-  if (v === 'NPI') return 'bg-purple-100 text-purple-700';
-  if (v === 'NFI') return 'bg-blue-100 text-blue-700';
-  return 'bg-amber-50 text-amber-700';
+  if (v === 'NPI') return { backgroundColor: '#f6f2ff', color: '#6929c4' };
+  if (v === 'NFI') return { backgroundColor: '#edf5ff', color: '#0043ce' };
+  return { backgroundColor: '#fdf6dd', color: '#a56500' };
 }
 
 export default function LaunchDetailModal({ record, onClose }: LaunchDetailModalProps) {
   if (!record) return null;
 
-  // Resolve source sheet from either real-data field or legacy field
-  const sheetName = record.sourceSheet ?? record.source?.sheetName;
+  const sheetName  = record.sourceSheet ?? record.source?.sheetName;
   const workbookName = record.source?.workbookName ?? 'Launch & Land - Announcement Exec 1-Pager.xlsx';
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-end"
+      style={{ position: 'fixed', inset: 0, zIndex: 50, display: 'flex', alignItems: 'flex-start', justifyContent: 'flex-end' }}
       onClick={onClose}
     >
       {/* Backdrop */}
-      <div className="absolute inset-0 bg-gray-900/30 backdrop-blur-[1px]" />
+      <div style={{ position: 'absolute', inset: 0, backgroundColor: 'rgba(22,22,22,0.5)' }} />
 
       {/* Panel */}
       <div
-        className="relative z-10 h-full w-full max-w-xl bg-white shadow-2xl overflow-y-auto flex flex-col"
-        onClick={(e) => e.stopPropagation()}
+        style={{ position: 'relative', zIndex: 10, height: '100%', width: '100%', maxWidth: '560px', backgroundColor: '#ffffff', overflowY: 'auto', display: 'flex', flexDirection: 'column', fontFamily: "'IBM Plex Sans', Arial, sans-serif" }}
+        onClick={e => e.stopPropagation()}
       >
+        {/* IBM blue top bar */}
+        <div style={{ height: '4px', backgroundColor: '#0f62fe', flexShrink: 0 }} />
+
         {/* Header */}
-        <div className="sticky top-0 bg-white border-b border-gray-200 px-6 py-4 flex items-start justify-between gap-4">
+        <div style={{ position: 'sticky', top: 0, backgroundColor: '#ffffff', borderBottom: '1px solid #e0e0e0', padding: '20px 24px', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '16px' }}>
           <div>
-            <h2 className="text-lg font-bold text-gray-900 leading-snug">{record.productName}</h2>
-            <div className="flex items-center gap-2 mt-1 flex-wrap">
-              <span className={`text-xs font-semibold px-2 py-0.5 rounded ${nfiNpiBadge(record.nfiOrNpi)}`}>
-                {record.nfiOrNpi || 'Unknown NFI/NPI'}
+            <p style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d', marginBottom: '4px' }}>
+              Launch Detail
+            </p>
+            <h2 style={{ fontSize: '20px', fontWeight: 300, color: '#161616', lineHeight: 1.3, letterSpacing: '-0.01em' }}>
+              {record.productName}
+            </h2>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '8px', flexWrap: 'wrap' }}>
+              <span style={{ ...nfiNpiBadge(record.nfiOrNpi), fontSize: '11px', fontWeight: 600, padding: '2px 10px', display: 'inline-block' }}>
+                {record.nfiOrNpi || 'Unknown'}
               </span>
-              <span className="text-xs text-gray-500">{record.launchType}</span>
-              <span className="text-xs text-gray-500">·</span>
-              <span className="text-xs text-gray-500">{record.tier}</span>
+              <span style={{ fontSize: '12px', color: '#8d8d8d' }}>{record.launchType}</span>
+              <span style={{ fontSize: '12px', color: '#c6c6c6' }}>·</span>
+              <span style={{ fontSize: '12px', color: '#8d8d8d' }}>{record.tier}</span>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="shrink-0 text-gray-400 hover:text-gray-700 text-xl leading-none mt-0.5"
+            style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#525252', fontSize: '20px', lineHeight: 1, padding: '4px', flexShrink: 0, marginTop: '2px' }}
             aria-label="Close"
-          >
-            ✕
-          </button>
+          >✕</button>
         </div>
 
         {/* Body */}
-        <div className="px-6 py-5 flex flex-col gap-5">
-          {/* Key fields grid */}
-          <div className="grid grid-cols-2 gap-4">
+        <div style={{ padding: '24px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
+
+          {/* Key fields */}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
             <Field label="Target Quarter"    value={record.targetQuarter} />
             <Field label="Announcement Date" value={record.announcementDate} />
             <Field label="Availability Date" value={record.date} />
@@ -78,52 +84,47 @@ export default function LaunchDetailModal({ record, onClose }: LaunchDetailModal
             <Field label="Tier"              value={record.tier} />
           </div>
 
-          {/* Timing text */}
-          {record.sourceTimingText && record.sourceTimingText.trim() !== '' && (
-            <div className="flex flex-col gap-1.5">
-              <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Timing Notes</span>
-              <p className="text-sm text-gray-700 leading-relaxed whitespace-pre-line">{record.sourceTimingText}</p>
+          {/* Timing */}
+          {record.sourceTimingText?.trim() && (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+              <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>Timing Notes</span>
+              <p style={{ fontSize: '14px', color: '#393939', lineHeight: 1.6, whiteSpace: 'pre-line' }}>{record.sourceTimingText}</p>
             </div>
           )}
 
           {/* Description */}
-          <div className="flex flex-col gap-1.5">
-            <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Description</span>
-            {record.description && record.description.trim() !== '' && record.description.toLowerCase() !== 'tbd' ? (
-              <p className="text-sm text-gray-800 leading-relaxed">{record.description}</p>
-            ) : (
-              <p className="text-sm italic text-amber-600">No description provided.</p>
-            )}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+            <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>Description</span>
+            {record.description?.trim() && record.description.toLowerCase() !== 'tbd'
+              ? <p style={{ fontSize: '14px', color: '#161616', lineHeight: 1.6 }}>{record.description}</p>
+              : <p style={{ fontSize: '14px', color: '#a56500', fontStyle: 'italic' }}>No description provided.</p>
+            }
           </div>
 
           {/* Extraction notes */}
           {record.extractionNotes && (
-            <div className="border border-gray-100 rounded-lg p-4 bg-gray-50 flex flex-col gap-3">
-              <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Extraction Notes</span>
-              <div className="grid grid-cols-1 gap-2 text-xs">
-                <div>
-                  <span className="font-semibold text-gray-500">NFI/NPI Reasoning: </span>
-                  <span className="text-gray-700">{record.extractionNotes.nfiNpiReason}</span>
+            <div style={{ backgroundColor: '#f4f4f4', border: '1px solid #e0e0e0', padding: '16px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+              <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>Extraction Notes</span>
+              {[
+                { k: 'NFI/NPI Reasoning', v: record.extractionNotes.nfiNpiReason },
+                { k: 'Tier Reasoning',    v: record.extractionNotes.tierReason },
+                { k: 'Portfolio Note',    v: record.extractionNotes.portfolioNote },
+              ].map(({ k, v }) => (
+                <div key={k}>
+                  <span style={{ fontSize: '11px', fontWeight: 600, color: '#525252' }}>{k}: </span>
+                  <span style={{ fontSize: '12px', color: '#393939' }}>{v}</span>
                 </div>
-                <div>
-                  <span className="font-semibold text-gray-500">Tier Reasoning: </span>
-                  <span className="text-gray-700">{record.extractionNotes.tierReason}</span>
-                </div>
-                <div>
-                  <span className="font-semibold text-gray-500">Portfolio Note: </span>
-                  <span className="text-gray-700">{record.extractionNotes.portfolioNote}</span>
-                </div>
-              </div>
+              ))}
             </div>
           )}
 
           {/* Source */}
           {(sheetName || workbookName) && (
-            <div className="border-t border-gray-100 pt-4 flex flex-col gap-2">
-              <span className="text-xs font-semibold uppercase tracking-wide text-gray-400">Source</span>
-              <div className="text-xs text-gray-500 flex flex-col gap-0.5">
-                <span>Workbook: <span className="text-gray-700">{workbookName}</span></span>
-                {sheetName && <span>Sheet: <span className="text-gray-700">{sheetName}</span></span>}
+            <div style={{ borderTop: '1px solid #e0e0e0', paddingTop: '16px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+              <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>Source</span>
+              <div style={{ fontSize: '12px', color: '#525252', display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                <span>Workbook: <span style={{ color: '#161616' }}>{workbookName}</span></span>
+                {sheetName && <span>Sheet: <span style={{ color: '#161616' }}>{sheetName}</span></span>}
               </div>
             </div>
           )}

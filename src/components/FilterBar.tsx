@@ -10,6 +10,31 @@ interface FilterBarProps {
   nfiNpiOptions: string[];
 }
 
+const inputStyle: React.CSSProperties = {
+  border: 'none',
+  borderBottom: '1px solid #8d8d8d',
+  backgroundColor: '#f4f4f4',
+  padding: '8px 12px',
+  fontSize: '14px',
+  color: '#161616',
+  fontFamily: "'IBM Plex Sans', Arial, sans-serif",
+  outline: 'none',
+  width: '100%',
+  borderRadius: 0,
+  transition: 'border-color 0.1s',
+};
+
+const inputActiveStyle: React.CSSProperties = {
+  ...inputStyle,
+  borderBottomColor: '#0f62fe',
+  borderBottomWidth: '2px',
+  backgroundColor: '#edf5ff',
+  color: '#0043ce',
+  fontWeight: 500,
+};
+
+const selectStyle = (active: boolean): React.CSSProperties => active ? inputActiveStyle : inputStyle;
+
 export default function FilterBar({
   filters,
   onChange,
@@ -33,150 +58,94 @@ export default function FilterBar({
   ].filter(Boolean).length;
 
   return (
-    <div className="card p-4">
-      <div className="flex flex-wrap gap-3 items-end">
-        {/* Search — wider, prominent */}
-        <div className="flex flex-col gap-1.5 flex-1 min-w-[200px]">
-          <label className="text-xs font-semibold text-gray-500 uppercase tracking-wide">
+    <div style={{ backgroundColor: '#ffffff', border: '1px solid #e0e0e0', borderRadius: 0 }}>
+      {/* Controls row */}
+      <div style={{ padding: '16px', display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'flex-end' }}>
+
+        {/* Search */}
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: '1 1 200px', minWidth: '200px' }}>
+          <label style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>
             Search
           </label>
-          <div className="relative">
-            <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm pointer-events-none">
-              🔍
-            </span>
+          <div style={{ position: 'relative' }}>
             <input
               type="text"
-              placeholder="Product name, portfolio, description…"
+              placeholder="Product name, portfolio…"
               value={filters.search}
               onChange={(e) => set('search', e.target.value)}
-              className="w-full border border-gray-300 rounded-lg pl-8 pr-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white transition"
+              style={{ ...inputStyle, paddingLeft: '32px', backgroundColor: filters.search ? '#edf5ff' : '#f4f4f4', borderBottomColor: filters.search ? '#0f62fe' : '#8d8d8d', borderBottomWidth: filters.search ? '2px' : '1px' }}
+              onFocus={e => { e.currentTarget.style.borderBottomColor = '#0f62fe'; e.currentTarget.style.borderBottomWidth = '2px'; }}
+              onBlur={e => { if (!filters.search) { e.currentTarget.style.borderBottomColor = '#8d8d8d'; e.currentTarget.style.borderBottomWidth = '1px'; } }}
             />
+            <span style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', color: '#8d8d8d', fontSize: '13px', pointerEvents: 'none' }}>⌕</span>
             {filters.search && (
               <button
                 onClick={() => set('search', '')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700 text-base leading-none"
-              >
-                ×
-              </button>
+                style={{ position: 'absolute', right: '8px', top: '50%', transform: 'translateY(-50%)', background: 'none', border: 'none', cursor: 'pointer', color: '#525252', fontSize: '16px', lineHeight: 1, padding: '2px' }}
+              >×</button>
             )}
           </div>
         </div>
 
-        {/* Dropdowns */}
-        <SelectFilter
-          label="Portfolio"
-          value={filters.portfolio}
-          options={portfolios}
-          onChange={(v) => set('portfolio', v)}
-        />
-        <SelectFilter
-          label="Quarter"
-          value={filters.targetQuarter}
-          options={quarters}
-          onChange={(v) => set('targetQuarter', v)}
-        />
-        <SelectFilter
-          label="NFI / NPI"
-          value={filters.nfiOrNpi}
-          options={nfiNpiOptions}
-          onChange={(v) => set('nfiOrNpi', v)}
-        />
-        <SelectFilter
-          label="Tier"
-          value={filters.tier}
-          options={tiers}
-          onChange={(v) => set('tier', v)}
-        />
-        <SelectFilter
-          label="Launch Type"
-          value={filters.launchType}
-          options={launchTypes}
-          onChange={(v) => set('launchType', v)}
-        />
+        <CarbonSelect label="Portfolio"    value={filters.portfolio}     options={portfolios}    onChange={v => set('portfolio', v)} />
+        <CarbonSelect label="Quarter"      value={filters.targetQuarter} options={quarters}      onChange={v => set('targetQuarter', v)} />
+        <CarbonSelect label="NFI / NPI"    value={filters.nfiOrNpi}      options={nfiNpiOptions} onChange={v => set('nfiOrNpi', v)} />
+        <CarbonSelect label="Tier"         value={filters.tier}          options={tiers}         onChange={v => set('tier', v)} />
+        <CarbonSelect label="Launch Type"  value={filters.launchType}    options={launchTypes}   onChange={v => set('launchType', v)} />
 
-        {/* Reset — only shown when filters are active */}
         {activeCount > 0 && (
-          <div className="flex flex-col gap-1.5 self-end">
-            <span className="text-xs font-semibold text-gray-500 uppercase tracking-wide opacity-0 select-none">
-              &nbsp;
-            </span>
-            <button
-              onClick={() => onChange(EMPTY_FILTERS)}
-              className="btn btn-danger-ghost"
-            >
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', alignSelf: 'flex-end' }}>
+            <span style={{ fontSize: '11px', color: 'transparent', userSelect: 'none' }}>x</span>
+            <button className="btn btn-danger-ghost" onClick={() => onChange(EMPTY_FILTERS)}>
               ✕ Clear {activeCount} filter{activeCount !== 1 ? 's' : ''}
             </button>
           </div>
         )}
       </div>
 
-      {/* Active filter pills */}
+      {/* Active filter tags */}
       {activeCount > 0 && (
-        <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-gray-100">
-          {filters.search && (
-            <ActivePill label={`Search: "${filters.search}"`} onRemove={() => set('search', '')} />
-          )}
-          {filters.portfolio && (
-            <ActivePill label={`Portfolio: ${filters.portfolio}`} onRemove={() => set('portfolio', '')} />
-          )}
-          {filters.targetQuarter && (
-            <ActivePill label={`Quarter: ${filters.targetQuarter}`} onRemove={() => set('targetQuarter', '')} />
-          )}
-          {filters.nfiOrNpi && (
-            <ActivePill label={`NFI/NPI: ${filters.nfiOrNpi}`} onRemove={() => set('nfiOrNpi', '')} />
-          )}
-          {filters.tier && (
-            <ActivePill label={`Tier: ${filters.tier}`} onRemove={() => set('tier', '')} />
-          )}
-          {filters.launchType && (
-            <ActivePill label={`Type: ${filters.launchType}`} onRemove={() => set('launchType', '')} />
-          )}
+        <div style={{ padding: '8px 16px 12px', borderTop: '1px solid #f4f4f4', display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+          {filters.search && <Tag label={`"${filters.search}"`} onRemove={() => set('search', '')} />}
+          {filters.portfolio && <Tag label={`Portfolio: ${filters.portfolio}`} onRemove={() => set('portfolio', '')} />}
+          {filters.targetQuarter && <Tag label={`Quarter: ${filters.targetQuarter}`} onRemove={() => set('targetQuarter', '')} />}
+          {filters.nfiOrNpi && <Tag label={`NFI/NPI: ${filters.nfiOrNpi}`} onRemove={() => set('nfiOrNpi', '')} />}
+          {filters.tier && <Tag label={`Tier: ${filters.tier}`} onRemove={() => set('tier', '')} />}
+          {filters.launchType && <Tag label={`Type: ${filters.launchType}`} onRemove={() => set('launchType', '')} />}
         </div>
       )}
     </div>
   );
 }
 
-interface SelectFilterProps {
-  label: string;
-  value: string;
-  options: string[];
-  onChange: (v: string) => void;
-}
-
-function SelectFilter({ label, value, options, onChange }: SelectFilterProps) {
-  const isActive = value !== '';
+function CarbonSelect({ label, value, options, onChange }: {
+  label: string; value: string; options: string[]; onChange: (v: string) => void;
+}) {
   return (
-    <div className="flex flex-col gap-1.5 min-w-[130px]">
-      <label className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{label}</label>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', minWidth: '130px' }}>
+      <label style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d' }}>
+        {label}
+      </label>
       <select
         value={value}
-        onChange={(e) => onChange(e.target.value)}
-        className={`border rounded-lg px-2.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white transition cursor-pointer ${
-          isActive
-            ? 'border-blue-400 text-blue-700 font-medium bg-blue-50'
-            : 'border-gray-300 text-gray-700'
-        }`}
+        onChange={e => onChange(e.target.value)}
+        style={selectStyle(value !== '')}
       >
         <option value="">All</option>
-        {options.map((o) => (
-          <option key={o} value={o}>{o}</option>
-        ))}
+        {options.map(o => <option key={o} value={o}>{o}</option>)}
       </select>
     </div>
   );
 }
 
-function ActivePill({ label, onRemove }: { label: string; onRemove: () => void }) {
+function Tag({ label, onRemove }: { label: string; onRemove: () => void }) {
   return (
-    <span className="filter-pill bg-blue-50 text-blue-700 border-blue-200">
+    <span className="filter-pill">
       {label}
       <button
         onClick={onRemove}
-        className="ml-1 text-blue-400 hover:text-blue-700 leading-none font-bold"
-      >
-        ×
-      </button>
+        style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#0043ce', fontWeight: 700, fontSize: '14px', lineHeight: 1, padding: '0 0 0 2px' }}
+      >×</button>
     </span>
   );
 }
