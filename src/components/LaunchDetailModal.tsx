@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { LaunchRecord } from '../types/launch';
 import LaunchRecommendations, { computeReadiness } from './LaunchRecommendations';
+import GoToMarketPanel from './GoToMarketPanel';
 
 interface LaunchDetailModalProps {
   record: LaunchRecord | null;
@@ -26,7 +27,7 @@ function nfiNpiBadge(value: string): React.CSSProperties {
   return { backgroundColor: '#fdf6dd', color: '#a56500' };
 }
 
-type Tab = 'details' | 'recommendations';
+type Tab = 'details' | 'recommendations' | 'gtm';
 
 export default function LaunchDetailModal({ record, onClose }: LaunchDetailModalProps) {
   const [tab, setTab] = useState<Tab>('details');
@@ -83,25 +84,29 @@ export default function LaunchDetailModal({ record, onClose }: LaunchDetailModal
 
           {/* Tab bar */}
           <div style={{ display: 'flex', gap: '0' }}>
-            {(['details', 'recommendations'] as Tab[]).map(t => (
+            {([
+              { key: 'details',         label: 'Details' },
+              { key: 'recommendations', label: '⚡ Launch Activities' },
+              { key: 'gtm',             label: '📣 Go-to-Market' },
+            ] as { key: Tab; label: string }[]).map(({ key, label }) => (
               <button
-                key={t}
-                onClick={() => setTab(t)}
+                key={key}
+                onClick={() => setTab(key)}
                 style={{
-                  padding: '10px 20px',
+                  padding: '10px 16px',
                   fontSize: '13px',
-                  fontWeight: tab === t ? 600 : 400,
-                  color: tab === t ? '#161616' : '#525252',
+                  fontWeight: tab === key ? 600 : 400,
+                  color: tab === key ? '#161616' : '#525252',
                   backgroundColor: 'transparent',
                   border: 'none',
-                  borderBottom: tab === t ? '3px solid #0f62fe' : '3px solid transparent',
+                  borderBottom: tab === key ? '3px solid #0f62fe' : '3px solid transparent',
                   cursor: 'pointer',
                   fontFamily: "'IBM Plex Sans', Arial, sans-serif",
                   transition: 'color 0.1s',
-                  textTransform: 'capitalize',
+                  whiteSpace: 'nowrap',
                 }}
               >
-                {t === 'recommendations' ? '⚡ Launch Activities' : 'Details'}
+                {label}
               </button>
             ))}
           </div>
@@ -174,6 +179,18 @@ export default function LaunchDetailModal({ record, onClose }: LaunchDetailModal
                 Activities are determined by this launch's tier and NFI/NPI classification.
               </p>
               <LaunchRecommendations record={record} />
+            </div>
+          )}
+
+          {/* ── GO-TO-MARKET TAB ────────────────────────────────────── */}
+          {tab === 'gtm' && (
+            <div>
+              <p style={{ fontSize: '12px', color: '#8d8d8d', marginBottom: '20px', lineHeight: 1.5 }}>
+                Go-to-market intelligence for{' '}
+                <span style={{ color: '#161616', fontWeight: 500 }}>{record.productName}</span>.
+                Positioning, promotion planning, use cases, and target industries based on portfolio and tier.
+              </p>
+              <GoToMarketPanel record={record} />
             </div>
           )}
         </div>
