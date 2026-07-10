@@ -276,7 +276,7 @@
     "announcementDate": "2026-07-30",
     "nfiOrNpi": "NFI",
     "targetQuarter": "Q3 2026",
-    "portfolio": "Platform, Infrastructure, Security & Observability",
+    "portfolio": "Data & AI",
     "date": "2026-07-30",
     "description": "AI adoption is accelerating faster than organizations can secure the enterprise data flowing through it, which can cause data exposure risk. Without visibility into AI data usage and exposure, organizations risk leaking sensitive information, violating compliance requirements, and losing competitive advantage. IBM Guardium Exposure Manager delivers end-to-end visibility and control over enterprise data used across AI applications, databases, and endpoints to allow you to secure AI data. By monitoring how data enters, transforms within, and exits AI systems, organizations can proactively identify sensitive data exposure risks, strengthen AI governance, and securely scale enterprise AI adoption.",
     "sourceSheet": "Guardium Exposure Manager GA",
