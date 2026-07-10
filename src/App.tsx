@@ -13,12 +13,23 @@ import LaunchTable from './components/LaunchTable';
 import LaunchDetailModal from './components/LaunchDetailModal';
 import Charts from './components/Charts';
 import DataQualityPanel from './components/DataQualityPanel';
+import DataQualityBanner from './components/DataQualityBanner';
+import TimelineView from './components/TimelineView';
 
 const ALL_RECORDS = rawData as LaunchRecord[];
 
+type ViewMode = 'table' | 'timeline';
+
+const PORTFOLIOS = [
+  'Data & AI',
+  'Platform, Infrastructure, Security & Observability',
+] as const;
+
 export default function App() {
-  const [filters, setFilters] = useState<FilterState>(EMPTY_FILTERS);
+  const [filters, setFilters]           = useState<FilterState>(EMPTY_FILTERS);
   const [selectedRecord, setSelectedRecord] = useState<LaunchRecord | null>(null);
+  const [bannerDismissed, setBannerDismissed] = useState(false);
+  const [viewMode, setViewMode]         = useState<ViewMode>('table');
 
   const filtered    = useMemo(() => applyFilters(ALL_RECORDS, filters), [filters]);
   const kpis        = useMemo(() => computeKpis(filtered), [filtered]);
@@ -97,10 +108,70 @@ export default function App() {
           <p style={{ fontSize: '12px', color: '#8d8d8d', marginTop: '4px' }}>
             Source: <span style={{ color: '#525252' }}>Launch &amp; Land — Announcement Exec 1-Pager.xlsx</span>
           </p>
+
+          {/* ── Quick-filter portfolio buttons ── */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '16px', flexWrap: 'wrap' }}>
+            <span style={{ fontSize: '11px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#8d8d8d', marginRight: '4px' }}>
+              My Portfolio:
+            </span>
+            {PORTFOLIOS.map((p, idx) => {
+              const active = filters.portfolio === p;
+              const color  = idx === 0 ? '#0f62fe' : '#6929c4';
+              return (
+                <button
+                  key={p}
+                  onClick={() => setFilters(f => ({
+                    ...f,
+                    portfolio: active ? '' : p,
+                  }))}
+                  style={{
+                    padding: '6px 14px',
+                    fontSize: '12px',
+                    fontWeight: active ? 600 : 400,
+                    backgroundColor: active ? color : '#ffffff',
+                    color: active ? '#ffffff' : color,
+                    border: `1px solid ${color}`,
+                    cursor: 'pointer',
+                    fontFamily: "'IBM Plex Sans', Arial, sans-serif",
+                    transition: 'all 0.1s',
+                    letterSpacing: '0.01em',
+                  }}
+                >
+                  {p === 'Platform, Infrastructure, Security & Observability'
+                    ? 'Platform, Infra, Security & Obs.'
+                    : p}
+                </button>
+              );
+            })}
+            {filters.portfolio && (
+              <button
+                onClick={() => setFilters(f => ({ ...f, portfolio: '' }))}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  color: '#8d8d8d',
+                  padding: '4px',
+                  fontFamily: "'IBM Plex Sans', Arial, sans-serif",
+                }}
+              >
+                ✕ Clear
+              </button>
+            )}
+          </div>
         </div>
       </div>
 
       <main className="max-w-screen-xl mx-auto px-6 py-6" style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+
+        {/* ── DATA QUALITY BANNER ─────────────────────────────────────────── */}
+        <DataQualityBanner
+          issues={dataQuality}
+          total={ALL_RECORDS.length}
+          dismissed={bannerDismissed}
+          onDismiss={() => setBannerDismissed(true)}
+        />
 
         {/* ── KPI CARDS ───────────────────────────────────────────────────── */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-px" style={{ backgroundColor: '#e0e0e0' }}>
@@ -134,17 +205,50 @@ export default function App() {
           <Charts records={filtered} />
         </section>
 
-        {/* ── LAUNCH TABLE ────────────────────────────────────────────────── */}
+        {/* ── LAUNCH RECORDS (table / timeline toggle) ────────────────────── */}
         <section>
-          <p className="section-heading" style={{ marginBottom: '12px' }}>
-            Launch Records
-            {isFiltered && (
-              <span style={{ color: '#0f62fe', marginLeft: '8px', textTransform: 'none', letterSpacing: 'normal', fontWeight: 600 }}>
-                ({filtered.length})
-              </span>
-            )}
-          </p>
-          <LaunchTable records={filtered} onSelect={setSelectedRecord} />
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px', gap: '12px', flexWrap: 'wrap' }}>
+            <p className="section-heading" style={{ margin: 0 }}>
+              Launch Records
+              {isFiltered && (
+                <span style={{ color: '#0f62fe', marginLeft: '8px', textTransform: 'none', letterSpacing: 'normal', fontWeight: 600 }}>
+                  ({filtered.length})
+                </span>
+              )}
+            </p>
+
+            {/* View toggle */}
+            <div style={{ display: 'flex', border: '1px solid #e0e0e0', backgroundColor: '#ffffff', flexShrink: 0 }}>
+              {([
+                { mode: 'table',    label: '≡ Table' },
+                { mode: 'timeline', label: '◫ Timeline' },
+              ] as { mode: ViewMode; label: string }[]).map(({ mode, label }) => (
+                <button
+                  key={mode}
+                  onClick={() => setViewMode(mode)}
+                  style={{
+                    padding: '6px 16px',
+                    fontSize: '12px',
+                    fontWeight: viewMode === mode ? 600 : 400,
+                    backgroundColor: viewMode === mode ? '#161616' : '#ffffff',
+                    color: viewMode === mode ? '#ffffff' : '#525252',
+                    border: 'none',
+                    borderRight: mode === 'table' ? '1px solid #e0e0e0' : 'none',
+                    cursor: 'pointer',
+                    fontFamily: "'IBM Plex Sans', Arial, sans-serif",
+                    transition: 'all 0.1s',
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {viewMode === 'table'
+            ? <LaunchTable records={filtered} onSelect={setSelectedRecord} />
+            : <TimelineView records={filtered} onSelect={setSelectedRecord} />
+          }
         </section>
 
         {/* ── DATA QUALITY ────────────────────────────────────────────────── */}
