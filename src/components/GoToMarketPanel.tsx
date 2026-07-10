@@ -32,12 +32,13 @@ function SectionHeading({ children }: { children: React.ReactNode }) {
 }
 
 export default function GoToMarketPanel({ record }: Props) {
-  const portfolio  = record.portfolio ?? 'Unspecified / inferred';
+  const portfolio  = record.portfolio ?? 'Data & AI';
   const tierKey    = (record.tier ?? '').trim();
   const nfiNpiKey  = (record.nfiOrNpi ?? 'Unknown').trim();
 
-  const useCases   = USE_CASES_BY_PORTFOLIO[portfolio] ?? USE_CASES_BY_PORTFOLIO['Unspecified / inferred'];
-  const industries = INDUSTRIES_BY_PORTFOLIO[portfolio] ?? INDUSTRIES_BY_PORTFOLIO['Unspecified / inferred'];
+  // The two canonical portfolio keys — fall back to Data & AI if somehow unmatched
+  const useCases   = USE_CASES_BY_PORTFOLIO[portfolio] ?? USE_CASES_BY_PORTFOLIO['Data & AI'];
+  const industries = INDUSTRIES_BY_PORTFOLIO[portfolio] ?? INDUSTRIES_BY_PORTFOLIO['Data & AI'];
 
   // Resolve promotion plan: Tier 1 gets everything, Tier 2 gets Tier 2, Tier 3 / unknown gets Tier 3
   const promoKey =
